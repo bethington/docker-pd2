@@ -1,0 +1,3 @@
+11/12 15:19:08.111  Auto-picking gateway based on GMT
+11/12 15:19:08.111      Find gateway closest to 06.00
+11/12 15:19:08.111      Gateway 2 (useast.battle.net at GMT 06) is closest to 06.00

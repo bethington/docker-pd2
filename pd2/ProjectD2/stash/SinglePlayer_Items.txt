@@ -1,0 +1,15 @@
+[
+  {
+    "iLevel": 1,
+    "location": "Equip",
+    "quality": "Normal",
+    "stats": [
+      {
+        "name": "+1 to Fire Bolt",
+        "skill": "Fire Bolt",
+        "value": 1
+      }
+    ],
+    "type": "Short Staff"
+  }
+]

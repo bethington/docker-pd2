@@ -1,0 +1,35 @@
+---------------------------------------------------------------
+BEN-PC Realm startup at 2025-11-12 15:18:48.245
+---------------------------------------------------------------
+15:18:48.245  ------------------------------------------------------
+15:18:48.245  2025-11-12 15:18:48
+15:18:48.245  Diablo II running under Windows .Net (Version 6.002)
+15:18:48.245  Vendor:  Intel
+15:18:48.245  Version: Pentium III (no brand) (Type 0, Family 6, Model E, Stepping C, Brand 0)
+15:18:48.253  Speed: Approx. 3600 MHz
+15:18:48.253  Total Physical Memory: 2048.00MB
+15:18:48.253  Application Path: C:\Diablo2Project
+15:18:48.273  Local IP: 192.168.240.1
+15:18:48.273  Computer name: BEN-PC
+15:18:48.273  ------------------------------------------------------
+15:18:48.273  
+15:18:48.274  imagehlp.dll loaded for better stack crawls.
+15:18:53.302  ........DirectSound progress: 0 buffers available is less than min needed 16 buffers for 3d sound
+15:18:53.330  ........DirectSound progress: 0 buffers available is less than min needed 16 buffers for 3d sound
+15:19:08.131  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:19:11.014  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:19:28.749  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:19:31.722  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:19:34.199  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:19:36.728  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:19:38.986  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:19:41.151  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:19:45.116  [PLAYER LOAD]  ClientAddPlayerToGame()  Error Loading:Spin  Error:7=nError
+15:19:55.585  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:19:59.498  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:20:13.848  [PLAYER LOAD]  ClientAddPlayerToGame()  Error Loading:Haan  Error:7=nError
+15:20:24.321  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:20:31.530  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:20:36.006  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:20:38.642  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)
+15:20:46.847  ***** DirectDraw error: SetEntries failed! - DDERR_GENERIC (0x80004005)

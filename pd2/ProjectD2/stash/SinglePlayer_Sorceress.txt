@@ -1,0 +1,1786 @@
+[
+  {
+    "iLevel": 33,
+    "location": "Equip",
+    "name": "Vidala's Snare",
+    "quality": "Set",
+    "set": "Vidala's Rig",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 25
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 20
+      },
+      {
+        "name": "Chance to Pierce",
+        "stat_id": 156,
+        "value": 30
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "iLevel": 32,
+    "location": "Equip",
+    "name": "Cathan's Seal",
+    "quality": "Set",
+    "set": "Cathan's Traps",
+    "stats": [
+      {
+        "name": "Life stolen per hit",
+        "stat_id": 60,
+        "value": 6
+      },
+      {
+        "name": "Physical Damage Taken Reduced by",
+        "stat_id": 34,
+        "value": 2
+      }
+    ],
+    "type": "Ring"
+  },
+  {
+    "defense": 14,
+    "iLevel": 33,
+    "location": "Equip",
+    "name": "Sigon's Gage",
+    "quality": "Set",
+    "set": "Sigon's Complete Steel",
+    "stats": [
+      {
+        "name": "to Strength",
+        "value": 10
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 20
+      }
+    ],
+    "type": "Gauntlets"
+  },
+  {
+    "defense": 5,
+    "iLevel": 31,
+    "location": "Stash",
+    "name": "Hwanin's Seal",
+    "quality": "Set",
+    "set": "Hwanin's Majesty",
+    "stats": [
+      {
+        "name": "to Minimum Lightning Damage",
+        "range": {
+          "max": 330,
+          "min": 3
+        },
+        "stat_id": 50,
+        "value": 3
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "range": {
+          "max": 330,
+          "min": 3
+        },
+        "stat_id": 51,
+        "value": 330
+      },
+      {
+        "name": "Prevent Monster Heal",
+        "stat_id": 117,
+        "value": 1
+      },
+      {
+        "name": "Damage Taken Gained as Mana when Hit",
+        "stat_id": 114,
+        "value": 12
+      },
+      {
+        "name": "Lightning Absorb",
+        "range": {
+          "max": 6,
+          "min": 4
+        },
+        "stat_id": 144,
+        "value": 6
+      },
+      {
+        "name": "Defense",
+        "stat_id": 214,
+        "value": 12
+      }
+    ],
+    "type": "Belt"
+  },
+  {
+    "defense": 108,
+    "iLevel": 68,
+    "location": "Equip",
+    "name": "Tal Rasha's Horadric Crest",
+    "quality": "Set",
+    "set": "Tal Rasha's Wrappings",
+    "stats": [
+      {
+        "name": "to Mana",
+        "range": {
+          "max": 35,
+          "min": 25
+        },
+        "stat_id": 9,
+        "value": 27
+      },
+      {
+        "name": "to Life",
+        "range": {
+          "max": 65,
+          "min": 50
+        },
+        "stat_id": 7,
+        "value": 52
+      },
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 45
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 39,
+        "value": 11
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 41,
+        "value": 11
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 43,
+        "value": 11
+      },
+      {
+        "name": "Poison Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 45,
+        "value": 11
+      },
+      {
+        "name": "Life stolen per hit",
+        "range": {
+          "max": 10,
+          "min": 6
+        },
+        "stat_id": 60,
+        "value": 9
+      },
+      {
+        "name": "Mana stolen per hit",
+        "range": {
+          "max": 10,
+          "min": 6
+        },
+        "stat_id": 62,
+        "value": 7
+      }
+    ],
+    "type": "Death Mask"
+  },
+  {
+    "iLevel": 81,
+    "name": "Razorswitch",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 40
+      },
+      {
+        "name": "Attacker Takes Damage of",
+        "stat_id": 78,
+        "value": 15
+      },
+      {
+        "name": "to Mana",
+        "stat_id": 9,
+        "value": 175
+      },
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 80
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "stat_id": 35,
+        "value": 15
+      },
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 50
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 50
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 50
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 50
+      },
+      {
+        "name": "to All Skills",
+        "range": {
+          "max": 2,
+          "min": 1
+        },
+        "stat_id": 127,
+        "value": 2
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Jo Staff"
+  },
+  {
+    "defense": 894,
+    "iLevel": 84,
+    "location": "Stash",
+    "name": "Griswold's Heart",
+    "quality": "Set",
+    "set": "Griswold's Legacy",
+    "sockets": 3,
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 500
+      },
+      {
+        "name": "to Strength",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "value": 17
+      },
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -40
+      },
+      {
+        "name": "to Amazon Skill Levels",
+        "skill": "Paladin Skills",
+        "value": 1
+      }
+    ],
+    "type": "Ornate Plate"
+  },
+  {
+    "defense": 267,
+    "iLevel": 81,
+    "location": "Stash",
+    "name": "Natalya's Totem",
+    "quality": "Set",
+    "set": "Natalya's Odium",
+    "stats": [
+      {
+        "name": "Defense",
+        "range": {
+          "max": 175,
+          "min": 135
+        },
+        "stat_id": 31,
+        "value": 153
+      },
+      {
+        "name": "to Dexterity",
+        "range": {
+          "max": 30,
+          "min": 25
+        },
+        "stat_id": 2,
+        "value": 27
+      },
+      {
+        "name": "to Strength",
+        "range": {
+          "max": 20,
+          "min": 15
+        },
+        "value": 16
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 39,
+        "value": 16
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 41,
+        "value": 16
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 43,
+        "value": 16
+      },
+      {
+        "name": "Poison Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 45,
+        "value": 16
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "range": {
+          "max": 6,
+          "min": 3
+        },
+        "stat_id": 35,
+        "value": 4
+      }
+    ],
+    "type": "Grim Helm"
+  },
+  {
+    "defense": 243,
+    "iLevel": 85,
+    "location": "Stash",
+    "name": "Hwanin's Splendor",
+    "quality": "Set",
+    "set": "Hwanin's Majesty",
+    "stats": [
+      {
+        "name": "Replenish Life",
+        "range": {
+          "max": 40,
+          "min": 30
+        },
+        "stat_id": 74,
+        "value": 33
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "stat_id": 35,
+        "value": 10
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 37
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 150,
+          "min": 100
+        },
+        "stat_id": 16,
+        "value": 114
+      },
+      {
+        "name": "to Attack Rating",
+        "range": {
+          "max": 350,
+          "min": 200
+        },
+        "stat_id": 19,
+        "value": 220
+      }
+    ],
+    "type": "Grand Crown"
+  },
+  {
+    "defense": 98,
+    "iLevel": 85,
+    "location": "Equip",
+    "name": "Tal Rasha's Fire-Spun Cloth",
+    "quality": "Set",
+    "set": "Tal Rasha's Wrappings",
+    "stats": [
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -20
+      },
+      {
+        "name": "to Mana",
+        "range": {
+          "max": 40,
+          "min": 20
+        },
+        "stat_id": 9,
+        "value": 29
+      },
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 20
+      },
+      {
+        "name": "Damage Taken Gained as Mana when Hit",
+        "stat_id": 114,
+        "value": 37
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 80,
+        "value": 11
+      }
+    ],
+    "type": "Mesh Belt"
+  },
+  {
+    "defense": 126,
+    "iLevel": 81,
+    "location": "Equip",
+    "name": "Wartraveler",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to Vitality",
+        "stat_id": 3,
+        "value": 10
+      },
+      {
+        "name": "to Strength",
+        "value": 10
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "range": {
+          "max": 50,
+          "min": 30
+        },
+        "stat_id": 80,
+        "value": 36
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 73,
+        "value": 30
+      },
+      {
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 25
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 190,
+          "min": 150
+        },
+        "stat_id": 16,
+        "value": 164
+      },
+      {
+        "name": "to Minimum Damage",
+        "range": {
+          "max": 25,
+          "min": 15
+        },
+        "stat_id": 21,
+        "value": 15
+      },
+      {
+        "name": "to Maximum Damage",
+        "range": {
+          "max": 25,
+          "min": 15
+        },
+        "stat_id": 22,
+        "value": 25
+      },
+      {
+        "name": "Attacker Takes Damage of",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 78,
+        "value": 5
+      },
+      {
+        "name": "Slower Stamina Drain",
+        "stat_id": 154,
+        "value": 40
+      }
+    ],
+    "type": "Battle Boots"
+  },
+  {
+    "defense": 1026,
+    "iLevel": 85,
+    "location": "Equip",
+    "name": "Tal Rasha's Howling Wind",
+    "quality": "Set",
+    "set": "Tal Rasha's Wrappings",
+    "stats": [
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -60
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "range": {
+          "max": 17,
+          "min": 10
+        },
+        "stat_id": 35,
+        "value": 13
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "range": {
+          "max": 80,
+          "min": 50
+        },
+        "stat_id": 80,
+        "value": 61
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 40
+      },
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 40
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 40
+      },
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 400
+      }
+    ],
+    "type": "Lacquered Plate"
+  },
+  {
+    "defense": 673,
+    "iLevel": 79,
+    "location": "Stash",
+    "name": "Haemosu's Adament",
+    "quality": "Set",
+    "set": "Heaven's Brethren",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 500
+      },
+      {
+        "name": "Defense vs. Missile",
+        "range": {
+          "max": 250,
+          "min": 200
+        },
+        "stat_id": 32,
+        "value": 230
+      },
+      {
+        "name": "to Life",
+        "range": {
+          "max": 100,
+          "min": 50
+        },
+        "stat_id": 7,
+        "value": 78
+      },
+      {
+        "name": "Defense vs. Melee",
+        "range": {
+          "max": 250,
+          "min": 200
+        },
+        "stat_id": 33,
+        "value": 219
+      },
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -20
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      }
+    ],
+    "type": "Cuirass"
+  },
+  {
+    "defense": 217,
+    "iLevel": 83,
+    "location": "Stash",
+    "name": "Guillaume's Face",
+    "quality": "Set",
+    "set": "Orphan's Call",
+    "stats": [
+      {
+        "name": "Enhanced Defense",
+        "stat_id": 16,
+        "value": 120
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 30
+      },
+      {
+        "name": "Chance of Crushing Blow",
+        "stat_id": 136,
+        "value": 35
+      },
+      {
+        "name": "Deadly Strike",
+        "stat_id": 141,
+        "value": 15
+      },
+      {
+        "name": "to Strength",
+        "value": 15
+      }
+    ],
+    "type": "Winged Helm"
+  },
+  {
+    "iLevel": 79,
+    "location": "Equip",
+    "name": "Bul-Kathos' Death Band",
+    "quality": "Set",
+    "set": "Bul-Kathos' Children",
+    "stats": [
+      {
+        "name": "% Enhanced Damage",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "value": 23
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 100
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 25,
+          "min": 15
+        },
+        "stat_id": 41,
+        "value": 21
+      },
+      {
+        "name": "Physical Damage Taken Reduced by",
+        "range": {
+          "max": 6,
+          "min": 4
+        },
+        "stat_id": 36,
+        "value": 5
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 23
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 23
+      }
+    ],
+    "type": "Ring"
+  },
+  {
+    "iLevel": 85,
+    "location": "Stash",
+    "name": "Sazabi's Cobalt Redeemer",
+    "quality": "Set",
+    "set": "Sazabi's Grand Tribute",
+    "stats": [
+      {
+        "name": "% Enhanced Damage",
+        "range": {
+          "max": 250,
+          "min": 150
+        },
+        "value": 180
+      },
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 40
+      },
+      {
+        "name": "Damage to Demons",
+        "stat_id": 121,
+        "value": 318
+      },
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 15
+      },
+      {
+        "name": "to Strength",
+        "value": 5
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 180
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 180
+      },
+      {
+        "name": "to Minimum Cold Damage",
+        "stat_id": 54,
+        "value": 175
+      },
+      {
+        "name": "to Maximum Cold Damage",
+        "stat_id": 55,
+        "value": 250
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 56,
+        "value": 50
+      },
+      {
+        "name": "Life after each Kill",
+        "stat_id": 86,
+        "value": 11
+      },
+      {
+        "name": "Indestructible",
+        "stat_id": 152,
+        "value": 1
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Cryptic Sword"
+  },
+  {
+    "defense": 670,
+    "iLevel": 85,
+    "location": "Stash",
+    "name": "Spiritual Custodian",
+    "quality": "Set",
+    "set": "The Disciple",
+    "stats": [
+      {
+        "name": "Defense",
+        "range": {
+          "max": 415,
+          "min": 305
+        },
+        "stat_id": 31,
+        "value": 390
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 34,
+          "min": 24
+        },
+        "stat_id": 39,
+        "value": 26
+      },
+      {
+        "name": "Damage to Undead",
+        "range": {
+          "max": 250,
+          "min": 200
+        },
+        "stat_id": 122,
+        "value": 201
+      },
+      {
+        "name": "to Minimum Poison Damage",
+        "stat_id": 57,
+        "value": 2458
+      },
+      {
+        "name": "to Maximum Poison Damage",
+        "stat_id": 58,
+        "value": 3482
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 59,
+        "value": 50
+      },
+      {
+        "chance": 25,
+        "level": 23,
+        "name": "25% Chance to cast level 23 Nova when struck"
+      }
+    ],
+    "type": "Dusk Shroud"
+  },
+  {
+    "iLevel": 85,
+    "location": "Stash",
+    "name": "Hwanin's Justice",
+    "quality": "Set",
+    "set": "Hwanin's Majesty",
+    "stats": [
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 330
+      },
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 40
+      },
+      {
+        "name": "% Enhanced Damage",
+        "range": {
+          "max": 250,
+          "min": 200
+        },
+        "value": 202
+      },
+      {
+        "name": "to Minimum Lightning Damage",
+        "range": {
+          "max": 25,
+          "min": 5
+        },
+        "stat_id": 50,
+        "value": 5
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "range": {
+          "max": 25,
+          "min": 5
+        },
+        "stat_id": 51,
+        "value": 25
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 202
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 202
+      },
+      {
+        "name": "Indestructible",
+        "stat_id": 152,
+        "value": 1
+      },
+      {
+        "chance": 10,
+        "level": 3,
+        "name": "10% Chance to cast level 3 Ice Blast on striking"
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Bill"
+  },
+  {
+    "iLevel": 85,
+    "location": "Inventory",
+    "quality": "Normal",
+    "type": "Horadric Cube"
+  },
+  {
+    "iLevel": 79,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 1,
+    "type": "Eld Rune"
+  },
+  {
+    "iLevel": 39,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 2,
+    "type": "El Rune"
+  },
+  {
+    "iLevel": 84,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 1,
+    "type": "Tir Rune"
+  },
+  {
+    "iLevel": 31,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 2,
+    "type": "Nef Rune"
+  },
+  {
+    "iLevel": 79,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Eth Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Ith Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Tal Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Ral Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Ort Rune"
+  },
+  {
+    "iLevel": 80,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Thul Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Amn Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Sol Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Shael Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Dol Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Hel Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Io Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Lum Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Ko Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Fal Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Lem Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Pul Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Um Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Mal Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Ist Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 42,
+    "type": "Gul Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Vex Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Ohm Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Lo Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Sur Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Ber Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Jah Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Cham Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Zod Rune"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Perfect Ruby"
+  },
+  {
+    "iLevel": 99,
+    "location": "Cube",
+    "quality": "Normal",
+    "quantity": 42,
+    "type": "Key"
+  },
+  {
+    "iLevel": 84,
+    "location": "Stash",
+    "name": "Thunderstroke",
+    "quality": "Unique",
+    "quantity": 38,
+    "stats": [
+      {
+        "name": "% Enhanced Damage",
+        "range": {
+          "max": 250,
+          "min": 200
+        },
+        "value": 220
+      },
+      {
+        "name": "to Minimum Lightning Damage",
+        "range": {
+          "max": 511,
+          "min": 1
+        },
+        "stat_id": 50,
+        "value": 1
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "range": {
+          "max": 511,
+          "min": 1
+        },
+        "stat_id": 51,
+        "value": 511
+      },
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 15
+      },
+      {
+        "name": "to Enemy Lightning Resistance",
+        "stat_id": 334,
+        "value": 15
+      },
+      {
+        "name": "+3 to Lightning Bolt",
+        "skill": "Lightning Bolt",
+        "value": 3
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "range": {
+          "max": 4,
+          "min": 2
+        },
+        "skill": "Javalin and Spear Skills (Amazon)",
+        "value": 4
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 220
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 220
+      },
+      {
+        "chance": 20,
+        "level": 28,
+        "name": "20% Chance to cast level 28 Lightning on striking"
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Matriarchal Javelin"
+  },
+  {
+    "count": 7,
+    "iLevel": 99,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Worldstone Shardÿc\/"
+  },
+  {
+    "defense": 114,
+    "iLevel": 85,
+    "location": "Stash",
+    "name": "Credendum",
+    "quality": "Set",
+    "set": "The Disciple",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 50
+      },
+      {
+        "name": "to Strength",
+        "value": 10
+      },
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 10
+      },
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 15
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 15
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 15
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 15
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 20
+      }
+    ],
+    "type": "Mithril Coil"
+  },
+  {
+    "defense": 84,
+    "iLevel": 85,
+    "location": "Stash",
+    "name": "M'avina's Tenet",
+    "quality": "Set",
+    "set": "M'avina's Battle Hymn",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 50
+      },
+      {
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 20
+      },
+      {
+        "name": "Mana stolen per hit",
+        "range": {
+          "max": 6,
+          "min": 3
+        },
+        "stat_id": 62,
+        "value": 5
+      },
+      {
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 5
+      }
+    ],
+    "type": "Sharkskin Belt"
+  },
+  {
+    "defense": 60,
+    "iLevel": 85,
+    "location": "Stash",
+    "name": "Rite of Passage",
+    "quality": "Set",
+    "set": "The Disciple",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 25
+      },
+      {
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 30
+      },
+      {
+        "name": "Cannot Be Frozen",
+        "stat_id": 153,
+        "value": 1
+      },
+      {
+        "name": "Maximum Stamina",
+        "range": {
+          "max": 25,
+          "min": 15
+        },
+        "stat_id": 11,
+        "value": 18
+      }
+    ],
+    "type": "Demonhide Boots"
+  },
+  {
+    "defense": 290,
+    "iLevel": 85,
+    "location": "Stash",
+    "name": "Ondal's Almighty",
+    "quality": "Set",
+    "set": "Heaven's Brethren",
+    "stats": [
+      {
+        "name": "Defense",
+        "range": {
+          "max": 150,
+          "min": 50
+        },
+        "stat_id": 31,
+        "value": 134
+      },
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -15
+      },
+      {
+        "name": "to Strength",
+        "range": {
+          "max": 15,
+          "min": 10
+        },
+        "value": 14
+      },
+      {
+        "name": "to Dexterity",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 2,
+        "value": 18
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 24
+      },
+      {
+        "name": "to All Skills",
+        "range": {
+          "max": 2,
+          "min": 1
+        },
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "chance": 10,
+        "level": 13,
+        "name": "10% Chance to cast level 13 Weaken on striking"
+      }
+    ],
+    "type": "Spired Helm"
+  },
+  {
+    "defense": 177,
+    "iLevel": 85,
+    "location": "Stash",
+    "name": "Sazabi's Mental Sheath",
+    "quality": "Set",
+    "set": "Sazabi's Grand Tribute",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 100
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 20,
+          "min": 15
+        },
+        "stat_id": 39,
+        "value": 17
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 20,
+          "min": 15
+        },
+        "stat_id": 41,
+        "value": 19
+      },
+      {
+        "name": "Replenish Life",
+        "stat_id": 74,
+        "value": 15
+      }
+    ],
+    "type": "Basinet"
+  },
+  {
+    "defense": 88,
+    "iLevel": 79,
+    "location": "Stash",
+    "name": "Laying of Hands",
+    "quality": "Set",
+    "set": "The Disciple",
+    "stats": [
+      {
+        "name": "Defense",
+        "range": {
+          "max": 50,
+          "min": 25
+        },
+        "stat_id": 31,
+        "value": 27
+      },
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 20
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 50,
+          "min": 30
+        },
+        "stat_id": 39,
+        "value": 33
+      },
+      {
+        "name": "Damage to Demons",
+        "range": {
+          "max": 200,
+          "min": 150
+        },
+        "stat_id": 121,
+        "value": 184
+      },
+      {
+        "chance": 10,
+        "level": 13,
+        "name": "10% Chance to cast level 13 Holy Bolt on striking"
+      }
+    ],
+    "type": "Bramble Mitts"
+  },
+  {
+    "defense": 84,
+    "iLevel": 80,
+    "location": "Stash",
+    "name": "M'avina's Tenet",
+    "quality": "Set",
+    "set": "M'avina's Battle Hymn",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 50
+      },
+      {
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 20
+      },
+      {
+        "name": "Mana stolen per hit",
+        "range": {
+          "max": 6,
+          "min": 3
+        },
+        "stat_id": 62,
+        "value": 5
+      },
+      {
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 5
+      }
+    ],
+    "type": "Sharkskin Belt"
+  },
+  {
+    "defense": 97,
+    "iLevel": 84,
+    "location": "Stash",
+    "name": "Naj's Circlet",
+    "quality": "Set",
+    "set": "Naj's Ancient Vestige",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 75
+      },
+      {
+        "name": "to Minimum Fire Damage",
+        "range": {
+          "max": 35,
+          "min": 25
+        },
+        "stat_id": 48,
+        "value": 25
+      },
+      {
+        "name": "to Maximum Fire Damage",
+        "range": {
+          "max": 35,
+          "min": 25
+        },
+        "stat_id": 49,
+        "value": 35
+      },
+      {
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 5
+      },
+      {
+        "name": "to Strength",
+        "value": 15
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 20
+      },
+      {
+        "chance": 12,
+        "level": 5,
+        "name": "12% Chance to cast level 5 Chain Lightning when struck"
+      }
+    ],
+    "type": "Circlet"
+  },
+  {
+    "iLevel": 80,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 2,
+    "type": "Perfect Skull"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Perfect Topaz"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 50,
+    "type": "Perfect Amethyst"
+  },
+  {
+    "iLevel": 81,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 2,
+    "type": "Perfect Emerald"
+  },
+  {
+    "iLevel": 33,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 2,
+    "type": "Flawless Skull"
+  },
+  {
+    "iLevel": 80,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 4,
+    "type": "Perfect Sapphire"
+  },
+  {
+    "iLevel": 33,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 4,
+    "type": "Flawless Diamond"
+  },
+  {
+    "iLevel": 32,
+    "location": "Equip",
+    "name": "Isenhart's Lightbrand",
+    "quality": "Set",
+    "set": "Isenhart's Armory",
+    "stats": [
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 20
+      },
+      {
+        "name": "to Minimum Damage",
+        "stat_id": 21,
+        "value": 10
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 224,
+        "value": 10
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Broad Sword"
+  },
+  {
+    "defense": 24,
+    "iLevel": 33,
+    "location": "Equip",
+    "name": "Sigon's Guard",
+    "quality": "Set",
+    "set": "Sigon's Complete Steel",
+    "stats": [
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "Increased Chance of Blocking",
+        "stat_id": 20,
+        "value": 20
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 30
+      }
+    ],
+    "type": "Tower Shield"
+  },
+  {
+    "iLevel": 80,
+    "location": "Stash",
+    "name": "Jewel of Fire",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Minimum Fire Damage",
+        "stat_id": 48,
+        "value": 6
+      },
+      {
+        "name": "to Maximum Fire Damage",
+        "stat_id": 49,
+        "value": 12
+      }
+    ],
+    "type": "Jewel"
+  }
+]

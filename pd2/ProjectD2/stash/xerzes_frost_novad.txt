@@ -1,0 +1,7884 @@
+[
+  {
+    "iLevel": 96,
+    "quality": "Normal",
+    "quantity": 40,
+    "type": "Key"
+  },
+  {
+    "iLevel": 88,
+    "name": "The Stone of Jordan",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to Mana",
+        "range": {
+          "max": 40,
+          "min": 20
+        },
+        "stat_id": 9,
+        "value": 24
+      },
+      {
+        "name": "Increase Maximum Mana",
+        "range": {
+          "max": 20,
+          "min": 15
+        },
+        "stat_id": 77,
+        "value": 19
+      },
+      {
+        "name": "to Minimum Lightning Damage",
+        "range": {
+          "max": 120,
+          "min": 1
+        },
+        "stat_id": 50,
+        "value": 1
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "range": {
+          "max": 120,
+          "min": 1
+        },
+        "stat_id": 51,
+        "value": 120
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "corrupted": 1,
+        "name": "to Mana after each Kill",
+        "stat_id": 138,
+        "value": 3
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 9
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1805
+      }
+    ],
+    "type": "Ring"
+  },
+  {
+    "iLevel": 89,
+    "name": "The Stone of Jordan",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to Mana",
+        "range": {
+          "max": 40,
+          "min": 20
+        },
+        "stat_id": 9,
+        "value": 21
+      },
+      {
+        "name": "Increase Maximum Mana",
+        "range": {
+          "max": 20,
+          "min": 15
+        },
+        "stat_id": 77,
+        "value": 17
+      },
+      {
+        "name": "to Minimum Lightning Damage",
+        "range": {
+          "max": 120,
+          "min": 1
+        },
+        "stat_id": 50,
+        "value": 1
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "range": {
+          "max": 120,
+          "min": 1
+        },
+        "stat_id": 51,
+        "value": 120
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "corrupted": 1,
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 15
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 36
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1459
+      }
+    ],
+    "type": "Ring"
+  },
+  {
+    "iLevel": 89,
+    "name": "Dwarf Star",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Extra Gold from Monsters",
+        "stat_id": 79,
+        "value": 100
+      },
+      {
+        "name": "Maximum Stamina",
+        "range": {
+          "max": 50,
+          "min": 35
+        },
+        "stat_id": 11,
+        "value": 50
+      },
+      {
+        "name": "Increased Chance of Blocking",
+        "stat_id": 20,
+        "value": 5
+      },
+      {
+        "name": "to Life",
+        "range": {
+          "max": 50,
+          "min": 35
+        },
+        "stat_id": 7,
+        "value": 41
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "range": {
+          "max": 15,
+          "min": 12
+        },
+        "stat_id": 35,
+        "value": 15
+      },
+      {
+        "name": "Fire Absorb",
+        "range": {
+          "max": 6,
+          "min": 4
+        },
+        "stat_id": 142,
+        "value": 8
+      },
+      {
+        "corrupted": 1,
+        "name": "Physical Damage Taken Reduced by",
+        "stat_id": 34,
+        "value": 5
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 46
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1711
+      }
+    ],
+    "type": "Ring"
+  },
+  {
+    "iLevel": 83,
+    "name": "Powered Amulet of Luck",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "stat_id": 80,
+        "value": 30
+      },
+      {
+        "corrupted": 1,
+        "name": "to Mana after each Kill",
+        "stat_id": 138,
+        "value": 2
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Lightning Skills (Sorceress)",
+        "value": 3
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 9
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1798
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "iLevel": 85,
+    "name": "Bul Katho's Wedding Band",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "Life stolen per hit",
+        "range": {
+          "max": 6,
+          "min": 4
+        },
+        "stat_id": 60,
+        "value": 5
+      },
+      {
+        "name": "Maximum Stamina",
+        "stat_id": 11,
+        "value": 50
+      },
+      {
+        "corrupted": 1,
+        "name": "to Strength",
+        "value": 7
+      },
+      {
+        "name": "to Life",
+        "stat_id": 216,
+        "value": 4
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 68
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1260
+      }
+    ],
+    "type": "Ring"
+  },
+  {
+    "iLevel": 1,
+    "quality": "Normal",
+    "type": "Ear"
+  },
+  {
+    "iLevel": 89,
+    "name": "Angelic Wings",
+    "quality": "Set",
+    "set": "Angelic Raiment",
+    "stats": [
+      {
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 3
+      },
+      {
+        "name": "Damage Taken Gained as Mana when Hit",
+        "stat_id": 114,
+        "value": 20
+      },
+      {
+        "corrupted": 1,
+        "name": "to Strength",
+        "value": 5
+      },
+      {
+        "corrupted": 1,
+        "name": "to Energy",
+        "stat_id": 1,
+        "value": 5
+      },
+      {
+        "corrupted": 1,
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 5
+      },
+      {
+        "corrupted": 1,
+        "name": "to Vitality",
+        "stat_id": 3,
+        "value": 5
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 65
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1988
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "iLevel": 92,
+    "name": "Death Mark",
+    "quality": "Crafted",
+    "stats": [
+      {
+        "name": "to Mana",
+        "stat_id": 9,
+        "value": 15
+      },
+      {
+        "name": "Regenerate Mana",
+        "stat_id": 27,
+        "value": 5
+      },
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 40
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 37
+      },
+      {
+        "name": "to Amazon Skill Levels",
+        "skill": "Sorceress Skills",
+        "value": 2
+      },
+      {
+        "corrupted": 1,
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 19
+      },
+      {
+        "name": "Half Freeze Duration",
+        "stat_id": 118,
+        "value": 1
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 42
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1954
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "iLevel": 99,
+    "quality": "Normal",
+    "type": "Skeleton Key"
+  },
+  {
+    "iLevel": 91,
+    "name": "Pus Spiter",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -60
+      },
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 10
+      },
+      {
+        "name": "% Enhanced Damage",
+        "range": {
+          "max": 220,
+          "min": 150
+        },
+        "value": 249
+      },
+      {
+        "name": "to All Skills",
+        "range": {
+          "max": 3,
+          "min": 2
+        },
+        "stat_id": 127,
+        "value": 2
+      },
+      {
+        "name": "Life after each Hit",
+        "range": {
+          "max": 25,
+          "min": 20
+        },
+        "stat_id": 424,
+        "value": 22
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 249
+      },
+      {
+        "corrupted": 1,
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 249
+      },
+      {
+        "name": "to Minimum Poison Damage",
+        "stat_id": 57,
+        "value": 384
+      },
+      {
+        "name": "to Maximum Poison Damage",
+        "stat_id": 58,
+        "value": 384
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 59,
+        "value": 100
+      },
+      {
+        "corrupted": 1,
+        "name": "Life stolen per hit",
+        "stat_id": 60,
+        "value": 5
+      },
+      {
+        "chance": 28,
+        "level": 35,
+        "name": "28% Chance to cast level 35 Lower Resist on striking"
+      },
+      {
+        "chance": 9,
+        "level": 6,
+        "name": "9% Chance to cast level 6 Poison Nova when struck"
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 224,
+        "value": 10
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 17
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1830
+      },
+      {
+        "name": "to Enemy Physical Resistance",
+        "stat_id": 425,
+        "value": 10
+      }
+    ],
+    "type": "Siege Crossbow"
+  },
+  {
+    "iLevel": 88,
+    "quality": "Superior",
+    "sockets": 4,
+    "stats": [
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 14
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 14
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 2
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Bow and Crossbow Skills (Amazon)",
+        "value": 3
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 32
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1664
+      }
+    ],
+    "type": "Grand Matron Bow"
+  },
+  {
+    "defense": 670,
+    "iLevel": 85,
+    "name": "Spiritual Custodian",
+    "quality": "Set",
+    "set": "The Disciple",
+    "stats": [
+      {
+        "name": "Defense",
+        "range": {
+          "max": 415,
+          "min": 305
+        },
+        "stat_id": 31,
+        "value": 390
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 55,
+          "min": 40
+        },
+        "stat_id": 39,
+        "value": 26
+      },
+      {
+        "name": "Damage to Undead",
+        "range": {
+          "max": 250,
+          "min": 200
+        },
+        "stat_id": 122,
+        "value": 201
+      },
+      {
+        "name": "to Minimum Poison Damage",
+        "stat_id": 57,
+        "value": 2458
+      },
+      {
+        "name": "to Maximum Poison Damage",
+        "stat_id": 58,
+        "value": 3482
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 59,
+        "value": 50
+      },
+      {
+        "chance": 25,
+        "level": 23,
+        "name": "25% Chance to cast level 23 Nova when struck"
+      }
+    ],
+    "type": "Dusk Shroud"
+  },
+  {
+    "defense": 290,
+    "iLevel": 85,
+    "name": "Ondal's Almighty",
+    "quality": "Set",
+    "set": "Heaven's Brethren",
+    "stats": [
+      {
+        "name": "Defense",
+        "range": {
+          "max": 150,
+          "min": 50
+        },
+        "stat_id": 31,
+        "value": 134
+      },
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -15
+      },
+      {
+        "name": "to Strength",
+        "range": {
+          "max": 15,
+          "min": 10
+        },
+        "value": 14
+      },
+      {
+        "name": "to Dexterity",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 2,
+        "value": 18
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 24
+      },
+      {
+        "name": "to All Skills",
+        "range": {
+          "max": 2,
+          "min": 1
+        },
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "chance": 10,
+        "level": 13,
+        "name": "10% Chance to cast level 13 Weaken on striking"
+      }
+    ],
+    "type": "Spired Helm"
+  },
+  {
+    "defense": 177,
+    "iLevel": 85,
+    "name": "Sazabi's Mental Sheath",
+    "quality": "Set",
+    "set": "Sazabi's Grand Tribute",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 100
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 20,
+          "min": 15
+        },
+        "stat_id": 39,
+        "value": 17
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 20,
+          "min": 15
+        },
+        "stat_id": 41,
+        "value": 19
+      },
+      {
+        "name": "Replenish Life",
+        "stat_id": 74,
+        "value": 15
+      }
+    ],
+    "type": "Basinet"
+  },
+  {
+    "defense": 84,
+    "iLevel": 80,
+    "name": "M'avina's Tenet",
+    "quality": "Set",
+    "set": "M'avina's Battle Hymn",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 50
+      },
+      {
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 20
+      },
+      {
+        "name": "Mana stolen per hit",
+        "range": {
+          "max": 6,
+          "min": 3
+        },
+        "stat_id": 62,
+        "value": 5
+      },
+      {
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 5
+      }
+    ],
+    "type": "Sharkskin Belt"
+  },
+  {
+    "iLevel": 85,
+    "name": "Hwanin's Justice",
+    "quality": "Set",
+    "set": "Hwanin's Majesty",
+    "stats": [
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 330
+      },
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 40
+      },
+      {
+        "name": "% Enhanced Damage",
+        "range": {
+          "max": 250,
+          "min": 200
+        },
+        "value": 202
+      },
+      {
+        "name": "to Minimum Lightning Damage",
+        "range": {
+          "max": 25,
+          "min": 5
+        },
+        "stat_id": 50,
+        "value": 5
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "range": {
+          "max": 25,
+          "min": 5
+        },
+        "stat_id": 51,
+        "value": 25
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 202
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 202
+      },
+      {
+        "name": "Indestructible",
+        "stat_id": 152,
+        "value": 1
+      },
+      {
+        "chance": 10,
+        "level": 3,
+        "name": "10% Chance to cast level 3 Ice Blast on striking"
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Bill"
+  },
+  {
+    "defense": 97,
+    "iLevel": 84,
+    "name": "Naj's Circlet",
+    "quality": "Set",
+    "set": "Naj's Ancient Vestige",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 75
+      },
+      {
+        "name": "to Minimum Fire Damage",
+        "range": {
+          "max": 35,
+          "min": 25
+        },
+        "stat_id": 48,
+        "value": 25
+      },
+      {
+        "name": "to Maximum Fire Damage",
+        "range": {
+          "max": 35,
+          "min": 25
+        },
+        "stat_id": 49,
+        "value": 35
+      },
+      {
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 5
+      },
+      {
+        "name": "to Strength",
+        "value": 15
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 20
+      },
+      {
+        "chance": 12,
+        "level": 5,
+        "name": "12% Chance to cast level 5 Chain Lightning when struck"
+      }
+    ],
+    "type": "Circlet"
+  },
+  {
+    "defense": 88,
+    "iLevel": 79,
+    "name": "Laying of Hands",
+    "quality": "Set",
+    "set": "The Disciple",
+    "stats": [
+      {
+        "name": "Defense",
+        "range": {
+          "max": 50,
+          "min": 25
+        },
+        "stat_id": 31,
+        "value": 27
+      },
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 20
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 50,
+          "min": 30
+        },
+        "stat_id": 39,
+        "value": 33
+      },
+      {
+        "name": "Damage to Demons",
+        "range": {
+          "max": 200,
+          "min": 150
+        },
+        "stat_id": 121,
+        "value": 184
+      },
+      {
+        "chance": 10,
+        "level": 13,
+        "name": "10% Chance to cast level 13 Holy Bolt on striking"
+      }
+    ],
+    "type": "Bramble Mitts"
+  },
+  {
+    "defense": 673,
+    "iLevel": 79,
+    "name": "Haemosu's Adament",
+    "quality": "Set",
+    "set": "Heaven's Brethren",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 500
+      },
+      {
+        "name": "Defense vs. Missile",
+        "range": {
+          "max": 250,
+          "min": 200
+        },
+        "stat_id": 32,
+        "value": 230
+      },
+      {
+        "name": "to Life",
+        "range": {
+          "max": 100,
+          "min": 50
+        },
+        "stat_id": 7,
+        "value": 78
+      },
+      {
+        "name": "Defense vs. Melee",
+        "range": {
+          "max": 250,
+          "min": 200
+        },
+        "stat_id": 33,
+        "value": 219
+      },
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -20
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      }
+    ],
+    "type": "Cuirass"
+  },
+  {
+    "defense": 267,
+    "iLevel": 81,
+    "name": "Natalya's Totem",
+    "quality": "Set",
+    "set": "Natalya's Odium",
+    "stats": [
+      {
+        "name": "Defense",
+        "range": {
+          "max": 175,
+          "min": 135
+        },
+        "stat_id": 31,
+        "value": 153
+      },
+      {
+        "name": "to Dexterity",
+        "range": {
+          "max": 30,
+          "min": 25
+        },
+        "stat_id": 2,
+        "value": 27
+      },
+      {
+        "name": "to Strength",
+        "range": {
+          "max": 20,
+          "min": 15
+        },
+        "value": 16
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 39,
+        "value": 16
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 41,
+        "value": 16
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 43,
+        "value": 16
+      },
+      {
+        "name": "Poison Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 45,
+        "value": 16
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "range": {
+          "max": 6,
+          "min": 3
+        },
+        "stat_id": 35,
+        "value": 4
+      }
+    ],
+    "type": "Grim Helm"
+  },
+  {
+    "defense": 217,
+    "iLevel": 83,
+    "name": "Guillaume's Face",
+    "quality": "Set",
+    "set": "Orphan's Call",
+    "stats": [
+      {
+        "name": "Enhanced Defense",
+        "stat_id": 16,
+        "value": 120
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 30
+      },
+      {
+        "name": "Chance of Crushing Blow",
+        "stat_id": 136,
+        "value": 35
+      },
+      {
+        "name": "Deadly Strike",
+        "stat_id": 141,
+        "value": 15
+      },
+      {
+        "name": "to Strength",
+        "value": 15
+      }
+    ],
+    "type": "Winged Helm"
+  },
+  {
+    "iLevel": 67,
+    "name": "Lucky Grand Charm of Substinence",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 26
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "stat_id": 80,
+        "value": 5
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "defense": 1026,
+    "iLevel": 85,
+    "name": "Tal Rasha's Howling Wind",
+    "quality": "Set",
+    "set": "Tal Rasha's Wrappings",
+    "stats": [
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -60
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "range": {
+          "max": 18,
+          "min": 12
+        },
+        "stat_id": 35,
+        "value": 13
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "range": {
+          "max": 90,
+          "min": 70
+        },
+        "stat_id": 80,
+        "value": 61
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 40
+      },
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 40
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 40
+      },
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 400
+      }
+    ],
+    "type": "Lacquered Plate"
+  },
+  {
+    "defense": 108,
+    "iLevel": 68,
+    "name": "Tal Rasha's Horadric Crest",
+    "quality": "Set",
+    "set": "Tal Rasha's Wrappings",
+    "stats": [
+      {
+        "name": "to Mana",
+        "range": {
+          "max": 35,
+          "min": 25
+        },
+        "stat_id": 9,
+        "value": 27
+      },
+      {
+        "name": "to Life",
+        "range": {
+          "max": 65,
+          "min": 50
+        },
+        "stat_id": 7,
+        "value": 52
+      },
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 45
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 39,
+        "value": 11
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 41,
+        "value": 11
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 43,
+        "value": 11
+      },
+      {
+        "name": "Poison Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 45,
+        "value": 11
+      },
+      {
+        "name": "Life stolen per hit",
+        "range": {
+          "max": 10,
+          "min": 6
+        },
+        "stat_id": 60,
+        "value": 9
+      },
+      {
+        "name": "Mana stolen per hit",
+        "range": {
+          "max": 10,
+          "min": 6
+        },
+        "stat_id": 62,
+        "value": 7
+      }
+    ],
+    "type": "Death Mask"
+  },
+  {
+    "defense": 243,
+    "iLevel": 85,
+    "name": "Hwanin's Splendor",
+    "quality": "Set",
+    "set": "Hwanin's Majesty",
+    "stats": [
+      {
+        "name": "Replenish Life",
+        "range": {
+          "max": 40,
+          "min": 30
+        },
+        "stat_id": 74,
+        "value": 33
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "stat_id": 35,
+        "value": 10
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 37
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 150,
+          "min": 100
+        },
+        "stat_id": 16,
+        "value": 114
+      },
+      {
+        "name": "to Attack Rating",
+        "range": {
+          "max": 350,
+          "min": 200
+        },
+        "stat_id": 19,
+        "value": 220
+      }
+    ],
+    "type": "Grand Crown"
+  },
+  {
+    "iLevel": 85,
+    "name": "Sazabi's Cobalt Redeemer",
+    "quality": "Set",
+    "set": "Sazabi's Grand Tribute",
+    "stats": [
+      {
+        "name": "% Enhanced Damage",
+        "range": {
+          "max": 250,
+          "min": 150
+        },
+        "value": 180
+      },
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 40
+      },
+      {
+        "name": "Damage to Demons",
+        "stat_id": 121,
+        "value": 318
+      },
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 15
+      },
+      {
+        "name": "to Strength",
+        "value": 5
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 180
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 180
+      },
+      {
+        "name": "to Minimum Cold Damage",
+        "stat_id": 54,
+        "value": 175
+      },
+      {
+        "name": "to Maximum Cold Damage",
+        "stat_id": 55,
+        "value": 250
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 56,
+        "value": 50
+      },
+      {
+        "name": "Life after each Kill",
+        "stat_id": 86,
+        "value": 11
+      },
+      {
+        "name": "Indestructible",
+        "stat_id": 152,
+        "value": 1
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Cryptic Sword"
+  },
+  {
+    "defense": 894,
+    "iLevel": 84,
+    "name": "Griswold's Heart",
+    "quality": "Set",
+    "set": "Griswold's Legacy",
+    "sockets": 3,
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 500
+      },
+      {
+        "name": "to Strength",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "value": 17
+      },
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -40
+      },
+      {
+        "name": "to Amazon Skill Levels",
+        "skill": "Paladin Skills",
+        "value": 1
+      }
+    ],
+    "type": "Ornate Plate"
+  },
+  {
+    "defense": 5,
+    "iLevel": 31,
+    "name": "Hwanin's Seal",
+    "quality": "Set",
+    "set": "Hwanin's Majesty",
+    "stats": [
+      {
+        "name": "to Minimum Lightning Damage",
+        "range": {
+          "max": 330,
+          "min": 3
+        },
+        "stat_id": 50,
+        "value": 3
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "range": {
+          "max": 330,
+          "min": 3
+        },
+        "stat_id": 51,
+        "value": 330
+      },
+      {
+        "name": "Prevent Monster Heal",
+        "stat_id": 117,
+        "value": 1
+      },
+      {
+        "name": "Damage Taken Gained as Mana when Hit",
+        "stat_id": 114,
+        "value": 12
+      },
+      {
+        "name": "Lightning Absorb",
+        "range": {
+          "max": 6,
+          "min": 4
+        },
+        "stat_id": 144,
+        "value": 6
+      },
+      {
+        "name": "Defense",
+        "stat_id": 214,
+        "value": 12
+      }
+    ],
+    "type": "Belt"
+  },
+  {
+    "defense": 114,
+    "iLevel": 85,
+    "name": "Credendum",
+    "quality": "Set",
+    "set": "The Disciple",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 50
+      },
+      {
+        "name": "to Strength",
+        "value": 10
+      },
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 10
+      },
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 15
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 15
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 15
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 15
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 20
+      }
+    ],
+    "type": "Mithril Coil"
+  },
+  {
+    "defense": 84,
+    "iLevel": 85,
+    "name": "M'avina's Tenet",
+    "quality": "Set",
+    "set": "M'avina's Battle Hymn",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 50
+      },
+      {
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 20
+      },
+      {
+        "name": "Mana stolen per hit",
+        "range": {
+          "max": 6,
+          "min": 3
+        },
+        "stat_id": 62,
+        "value": 5
+      },
+      {
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 5
+      }
+    ],
+    "type": "Sharkskin Belt"
+  },
+  {
+    "defense": 60,
+    "iLevel": 85,
+    "name": "Rite of Passage",
+    "quality": "Set",
+    "set": "The Disciple",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 25
+      },
+      {
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 30
+      },
+      {
+        "name": "Cannot Be Frozen",
+        "stat_id": 153,
+        "value": 1
+      },
+      {
+        "name": "Maximum Stamina",
+        "range": {
+          "max": 25,
+          "min": 15
+        },
+        "stat_id": 11,
+        "value": 18
+      }
+    ],
+    "type": "Demonhide Boots"
+  },
+  {
+    "iLevel": 84,
+    "name": "Thunderstroke",
+    "quality": "Unique",
+    "quantity": 38,
+    "stats": [
+      {
+        "name": "% Enhanced Damage",
+        "range": {
+          "max": 250,
+          "min": 200
+        },
+        "value": 220
+      },
+      {
+        "name": "to Minimum Lightning Damage",
+        "range": {
+          "max": 511,
+          "min": 1
+        },
+        "stat_id": 50,
+        "value": 1
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "range": {
+          "max": 511,
+          "min": 1
+        },
+        "stat_id": 51,
+        "value": 511
+      },
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 15
+      },
+      {
+        "name": "to Enemy Lightning Resistance",
+        "stat_id": 334,
+        "value": 15
+      },
+      {
+        "name": "+3 to Lightning Bolt",
+        "skill": "Lightning Bolt",
+        "value": 3
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "range": {
+          "max": 3,
+          "min": 2
+        },
+        "skill": "Javalin and Spear Skills (Amazon)",
+        "value": 4
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 220
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 220
+      },
+      {
+        "chance": 20,
+        "level": 28,
+        "name": "20% Chance to cast level 28 Lightning on striking"
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Matriarchal Javelin"
+  },
+  {
+    "defense": 104,
+    "iLevel": 87,
+    "name": "Harlequin Crest",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 2
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "range": {
+          "max": 50,
+          "min": 25
+        },
+        "stat_id": 80,
+        "value": 28
+      },
+      {
+        "name": "to Energy",
+        "stat_id": 1,
+        "value": 2
+      },
+      {
+        "name": "to Strength",
+        "value": 2
+      },
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 2
+      },
+      {
+        "name": "to Vitality",
+        "stat_id": 3,
+        "value": 2
+      },
+      {
+        "name": "Physical Damage Taken Reduced by",
+        "range": {
+          "max": 6,
+          "min": 4
+        },
+        "stat_id": 36,
+        "value": 5
+      },
+      {
+        "corrupted": 1,
+        "name": "Mana stolen per hit",
+        "stat_id": 62,
+        "value": 5
+      },
+      {
+        "name": "to Life",
+        "stat_id": 216,
+        "value": 8
+      },
+      {
+        "name": "to Mana",
+        "stat_id": 217,
+        "value": 8
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 58
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1799
+      }
+    ],
+    "type": "Shako"
+  },
+  {
+    "defense": 113,
+    "iLevel": 89,
+    "name": "Snowclash",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to Maximum Cold Resist",
+        "range": {
+          "max": 8,
+          "min": 5
+        },
+        "stat_id": 44,
+        "value": 5
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 170,
+          "min": 130
+        },
+        "stat_id": 16,
+        "value": 164
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 45,
+          "min": 30
+        },
+        "stat_id": 43,
+        "value": 21
+      },
+      {
+        "name": "to Cold Skills",
+        "range": {
+          "max": 2,
+          "min": 1
+        },
+        "stat_id": 362,
+        "value": 2
+      },
+      {
+        "corrupted": 1,
+        "name": "to Strength",
+        "value": 4
+      },
+      {
+        "corrupted": 1,
+        "name": "to Energy",
+        "stat_id": 1,
+        "value": 4
+      },
+      {
+        "corrupted": 1,
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 4
+      },
+      {
+        "corrupted": 1,
+        "name": "to Vitality",
+        "stat_id": 3,
+        "value": 4
+      },
+      {
+        "name": "to Minimum Cold Damage",
+        "stat_id": 54,
+        "value": 39
+      },
+      {
+        "name": "to Maximum Cold Damage",
+        "stat_id": 55,
+        "value": 63
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 56,
+        "value": 75
+      },
+      {
+        "chance": 5,
+        "level": 17,
+        "name": "5% Chance to cast level 17 Blizzard when struck"
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 65
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1643
+      }
+    ],
+    "type": "Battle Belt"
+  },
+  {
+    "defense": 2018,
+    "iLevel": 91,
+    "isEthereal": true,
+    "name": "Que-Hegan's Wisdon",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 20
+      },
+      {
+        "name": "to Mana after each Kill",
+        "range": {
+          "max": 9,
+          "min": 6
+        },
+        "stat_id": 138,
+        "value": 5
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "range": {
+          "max": 10,
+          "min": 6
+        },
+        "stat_id": 35,
+        "value": 8
+      },
+      {
+        "name": "to Energy",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 1,
+        "value": 20
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 20
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 160,
+          "min": 140
+        },
+        "stat_id": 16,
+        "value": 210
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 2
+      },
+      {
+        "corrupted": 1,
+        "name": "Indestructible",
+        "stat_id": 152,
+        "value": 1
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 48
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1882
+      }
+    ],
+    "type": "Archon Plate"
+  },
+  {
+    "defense": 667,
+    "iLevel": 88,
+    "name": "Medusa's Gaze",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 180,
+          "min": 150
+        },
+        "stat_id": 16,
+        "value": 176
+      },
+      {
+        "name": "Slows Target by",
+        "stat_id": 150,
+        "value": 20
+      },
+      {
+        "name": "Life stolen per hit",
+        "range": {
+          "max": 9,
+          "min": 5
+        },
+        "stat_id": 60,
+        "value": 9
+      },
+      {
+        "name": "to Cold Skills",
+        "stat_id": 362,
+        "value": 2
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 80,
+          "min": 40
+        },
+        "stat_id": 43,
+        "value": 55
+      },
+      {
+        "name": "Faster Cast Rate",
+        "range": {
+          "max": 40,
+          "min": 30
+        },
+        "stat_id": 105,
+        "value": 38
+      },
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -25
+      },
+      {
+        "corrupted": 1,
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 17
+      },
+      {
+        "corrupted": 1,
+        "name": "to Maximum Fire Resist",
+        "stat_id": 40,
+        "value": 4
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 126,
+        "value": 2
+      },
+      {
+        "chance": 10,
+        "level": 7,
+        "name": "10% Chance to cast level 7 Lower Resist when struck"
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 53
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1956
+      }
+    ],
+    "type": "Aegis"
+  },
+  {
+    "defense": 279,
+    "iLevel": 88,
+    "name": "Skin of the Vipermagi",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 87,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 5
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 4
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 43,
+            "name": "100% Chance to cast level 43 Frost Nova when you Level-Up"
+          }
+        ],
+        "type": "Jewel"
+      }
+    ],
+    "sockets": 1,
+    "stats": [
+      {
+        "name": "Enhanced Defense",
+        "stat_id": 16,
+        "value": 120
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 39,
+        "value": 42
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 41,
+        "value": 42
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 43,
+        "value": 42
+      },
+      {
+        "name": "Poison Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 45,
+        "value": 42
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 30
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "range": {
+          "max": 8,
+          "min": 5
+        },
+        "stat_id": 35,
+        "value": 7
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 51
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1938
+      }
+    ],
+    "type": "Serpentskin Armor"
+  },
+  {
+    "defense": 103,
+    "iLevel": 87,
+    "name": "Infernostride",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to Minimum Fire Damage",
+        "range": {
+          "max": 66,
+          "min": 24
+        },
+        "stat_id": 48,
+        "value": 24
+      },
+      {
+        "name": "to Maximum Fire Damage",
+        "range": {
+          "max": 66,
+          "min": 24
+        },
+        "stat_id": 49,
+        "value": 66
+      },
+      {
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 25
+      },
+      {
+        "name": "to Maximum Fire Resist",
+        "stat_id": 40,
+        "value": 5
+      },
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 30
+      },
+      {
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 2
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 150,
+          "min": 120
+        },
+        "stat_id": 16,
+        "value": 147
+      },
+      {
+        "name": "Extra Gold from Monsters",
+        "range": {
+          "max": 70,
+          "min": 40
+        },
+        "stat_id": 79,
+        "value": 55
+      },
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 15
+      },
+      {
+        "corrupted": 1,
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 10
+      },
+      {
+        "corrupted": 1,
+        "name": "to Maximum Cold Resist",
+        "stat_id": 44,
+        "value": 2
+      },
+      {
+        "chance": 10,
+        "level": 16,
+        "name": "10% Chance to cast level 16 Blaze when struck"
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 54
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1948
+      }
+    ],
+    "type": "Demonhide Boots"
+  },
+  {
+    "defense": 24,
+    "iLevel": 89,
+    "name": "Magefist",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 20
+      },
+      {
+        "name": "Regenerate Mana",
+        "range": {
+          "max": 25,
+          "min": 10
+        },
+        "stat_id": 27,
+        "value": 18
+      },
+      {
+        "name": "to Cold Skills",
+        "stat_id": 362,
+        "value": 1
+      },
+      {
+        "name": "to Minimum Cold Damage",
+        "range": {
+          "max": 18,
+          "min": 10
+        },
+        "stat_id": 54,
+        "value": 10
+      },
+      {
+        "name": "to Maximum Cold Damage",
+        "range": {
+          "max": 18,
+          "min": 10
+        },
+        "stat_id": 55,
+        "value": 18
+      },
+      {
+        "name": "an evil force",
+        "range": {
+          "max": 18,
+          "min": 10
+        },
+        "stat_id": 56,
+        "value": 16
+      },
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 10
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 16,
+        "value": 22
+      },
+      {
+        "corrupted": 1,
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 14
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 39
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1558
+      }
+    ],
+    "type": "Light Gauntlets"
+  },
+  {
+    "defense": 154,
+    "iLevel": 92,
+    "name": "Wartraveler",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to Vitality",
+        "stat_id": 3,
+        "value": 10
+      },
+      {
+        "name": "to Strength",
+        "value": 10
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "range": {
+          "max": 50,
+          "min": 30
+        },
+        "stat_id": 80,
+        "value": 43
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 73,
+        "value": 30
+      },
+      {
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 25
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 190,
+          "min": 150
+        },
+        "stat_id": 16,
+        "value": 216
+      },
+      {
+        "name": "to Minimum Damage",
+        "range": {
+          "max": 25,
+          "min": 15
+        },
+        "stat_id": 21,
+        "value": 15
+      },
+      {
+        "name": "to Maximum Damage",
+        "range": {
+          "max": 25,
+          "min": 15
+        },
+        "stat_id": 22,
+        "value": 25
+      },
+      {
+        "name": "Attacker Takes Damage of",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 78,
+        "value": 6
+      },
+      {
+        "name": "Slower Stamina Drain",
+        "stat_id": 154,
+        "value": 40
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 33
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1255
+      }
+    ],
+    "type": "Battle Boots"
+  },
+  {
+    "defense": 146,
+    "iLevel": 91,
+    "name": "Stormshield",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 1,
+        "isGem": true,
+        "quality": "Normal",
+        "type": "Perfect Diamond"
+      }
+    ],
+    "sockets": 1,
+    "stats": [
+      {
+        "name": "Physical Damage Taken Reduced by",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 36,
+        "value": 25
+      },
+      {
+        "name": "to Strength",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "value": 28
+      },
+      {
+        "name": "Faster Block Rate",
+        "stat_id": 102,
+        "value": 35
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 25
+      },
+      {
+        "name": "Increased Chance of Blocking",
+        "stat_id": 20,
+        "value": 25
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 50,
+          "min": 40
+        },
+        "stat_id": 43,
+        "value": 48
+      },
+      {
+        "name": "Attacker Takes Lightning Damage of",
+        "range": {
+          "max": 250,
+          "min": 150
+        },
+        "stat_id": 128,
+        "value": 184
+      },
+      {
+        "name": "Indestructible",
+        "stat_id": 152,
+        "value": 1
+      },
+      {
+        "corrupted": 1,
+        "name": "Cannot Be Frozen",
+        "stat_id": 153,
+        "value": 1
+      },
+      {
+        "name": "Defense",
+        "stat_id": 214,
+        "value": 30
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 45
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1839
+      }
+    ],
+    "type": "Monarch"
+  },
+  {
+    "defense": 312,
+    "iLevel": 90,
+    "name": "Nightwing's Veil",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 94,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 5
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 4
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 37,
+            "name": "100% Chance to cast level 37 Blizzard when you Die"
+          }
+        ],
+        "type": "Jewel"
+      }
+    ],
+    "sockets": 1,
+    "stats": [
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 120,
+          "min": 90
+        },
+        "stat_id": 16,
+        "value": 95
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 2
+      },
+      {
+        "name": "to Dexterity",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 2,
+        "value": 12
+      },
+      {
+        "name": "Cold Absorb",
+        "range": {
+          "max": 9,
+          "min": 5
+        },
+        "stat_id": 149,
+        "value": 9
+      },
+      {
+        "name": "Half Freeze Duration",
+        "stat_id": 118,
+        "value": 1
+      },
+      {
+        "name": "to Cold Skill Damage",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 331,
+        "value": 15
+      },
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -50
+      },
+      {
+        "name": "to Enemy Cold Resistance",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 335,
+        "value": 10
+      },
+      {
+        "corrupted": 1,
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 35
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 37
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1462
+      }
+    ],
+    "type": "Spired Helm"
+  },
+  {
+    "iLevel": 89,
+    "isEthereal": true,
+    "isRuneword": true,
+    "quality": "Normal",
+    "runeword": "Insight",
+    "socketed": [
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Ral Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Tir Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Tal Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Sol Rune"
+      }
+    ],
+    "sockets": 4,
+    "stats": [
+      {
+        "name": "% Enhanced Damage",
+        "range": {
+          "max": 240,
+          "min": 180
+        },
+        "value": 165
+      },
+      {
+        "name": "Bonus to Attack Rating",
+        "range": {
+          "max": 250,
+          "min": 180
+        },
+        "stat_id": 119,
+        "value": 228
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "stat_id": 80,
+        "value": 23
+      },
+      {
+        "name": "+2 to Critical Strike",
+        "range": {
+          "max": 6,
+          "min": 1
+        },
+        "skill": "Critical Strike",
+        "value": 2
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 35
+      },
+      {
+        "name": "Level 17 Meditation Aura When Equipped",
+        "range": {
+          "max": 17,
+          "min": 12
+        }
+      },
+      {
+        "name": "to Strength",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "value": 16
+      },
+      {
+        "name": "to Energy",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 1,
+        "value": 16
+      },
+      {
+        "name": "to Dexterity",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 2,
+        "value": 16
+      },
+      {
+        "name": "to Vitality",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 3,
+        "value": 16
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Colossus Voulge"
+  },
+  {
+    "defense": 280,
+    "iLevel": 92,
+    "name": "Lidless Wall",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Fal Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Fal Rune"
+      }
+    ],
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 1
+      },
+      {
+        "name": "to All Skills",
+        "range": {
+          "max": 2,
+          "min": 1
+        },
+        "stat_id": 127,
+        "value": 2
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 20
+      },
+      {
+        "name": "to Mana after each Kill",
+        "range": {
+          "max": 6,
+          "min": 4
+        },
+        "stat_id": 138,
+        "value": 4
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 130,
+          "min": 80
+        },
+        "stat_id": 16,
+        "value": 86
+      },
+      {
+        "name": "to Energy",
+        "stat_id": 1,
+        "value": 10
+      },
+      {
+        "name": "Increase Maximum Mana",
+        "stat_id": 77,
+        "value": 10
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 32
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1495
+      }
+    ],
+    "type": "Grim Shield"
+  },
+  {
+    "iLevel": 89,
+    "name": "Mang Song's Lesson",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Ist Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Ist Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Ist Rune"
+      }
+    ],
+    "sockets": 3,
+    "stats": [
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 6
+      },
+      {
+        "name": "to Enemy Fire Resistance",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 333,
+        "value": 24
+      },
+      {
+        "name": "to Enemy Lightning Resistance",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 334,
+        "value": 27
+      },
+      {
+        "name": "to Enemy Cold Resistance",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 335,
+        "value": 23
+      },
+      {
+        "name": "Regenerate Mana",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 27,
+        "value": 27
+      },
+      {
+        "corrupted": 1,
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 95
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 16
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1819
+      }
+    ],
+    "type": "Archon Staff"
+  },
+  {
+    "defense": 1814,
+    "iLevel": 88,
+    "isEthereal": true,
+    "name": "Shaftstop",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Defense vs. Missile",
+        "stat_id": 32,
+        "value": 250
+      },
+      {
+        "name": "Physical Damage Taken Reduced by",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 36,
+        "value": 30
+      },
+      {
+        "name": "to Life",
+        "range": {
+          "max": 140,
+          "min": 100
+        },
+        "stat_id": 7,
+        "value": 135
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 220,
+          "min": 180
+        },
+        "stat_id": 16,
+        "value": 198
+      },
+      {
+        "corrupted": 1,
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 12
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 44
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1815
+      }
+    ],
+    "type": "Boneweave"
+  },
+  {
+    "iLevel": 96,
+    "name": "Glacial Gnarled Staff",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+1 to Cold Enchant",
+        "skill": "Cold Enchant",
+        "value": 1
+      },
+      {
+        "name": "+3 to Shiver Armor",
+        "skill": "Shiver Armor",
+        "value": 3
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 3
+      }
+    ],
+    "type": "Gnarled Staff"
+  },
+  {
+    "defense": 140,
+    "iLevel": 87,
+    "name": "Stormshield",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Vex Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Lo Rune"
+      }
+    ],
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Physical Damage Taken Reduced by",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 36,
+        "value": 30
+      },
+      {
+        "name": "to Strength",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "value": 22
+      },
+      {
+        "name": "Faster Block Rate",
+        "stat_id": 102,
+        "value": 35
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 25
+      },
+      {
+        "name": "Increased Chance of Blocking",
+        "stat_id": 20,
+        "value": 25
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 50,
+          "min": 40
+        },
+        "stat_id": 43,
+        "value": 61
+      },
+      {
+        "name": "Attacker Takes Lightning Damage of",
+        "range": {
+          "max": 250,
+          "min": 150
+        },
+        "stat_id": 128,
+        "value": 155
+      },
+      {
+        "corrupted": 1,
+        "name": "to Maximum Cold Resist",
+        "stat_id": 44,
+        "value": 5
+      },
+      {
+        "name": "Indestructible",
+        "stat_id": 152,
+        "value": 1
+      },
+      {
+        "name": "Defense",
+        "stat_id": 214,
+        "value": 30
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 54
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1964
+      }
+    ],
+    "type": "Monarch"
+  },
+  {
+    "defense": 133,
+    "iLevel": 99,
+    "name": "Arachnid Mesh",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 120,
+          "min": 90
+        },
+        "stat_id": 16,
+        "value": 112
+      },
+      {
+        "name": "Faster Cast Rate",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 105,
+        "value": 20
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "Slows Target by",
+        "stat_id": 150,
+        "value": 20
+      },
+      {
+        "name": "Increase Maximum Mana",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 77,
+        "value": 5
+      },
+      {
+        "corrupted": 1,
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 15
+      },
+      {
+        "charges": "(31\/31 Charges)",
+        "level": 3,
+        "skill": "Venom"
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 36
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1475
+      }
+    ],
+    "type": "Spiderweb Sash"
+  },
+  {
+    "defense": 290,
+    "iLevel": 89,
+    "name": "Griswold's Valor",
+    "quality": "Set",
+    "set": "Griswold's Legacy",
+    "sockets": 3,
+    "stats": [
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 75,
+          "min": 50
+        },
+        "stat_id": 16,
+        "value": 75
+      },
+      {
+        "name": "Absorbs Cold Damage",
+        "stat_id": 234,
+        "value": 2
+      },
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -40
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "range": {
+          "max": 50,
+          "min": 30
+        },
+        "stat_id": 80,
+        "value": 49
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 25,
+          "min": 15
+        },
+        "stat_id": 39,
+        "value": 46
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 25,
+          "min": 15
+        },
+        "stat_id": 41,
+        "value": 15
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 25,
+          "min": 15
+        },
+        "stat_id": 43,
+        "value": 15
+      },
+      {
+        "name": "Poison Resist",
+        "range": {
+          "max": 25,
+          "min": 15
+        },
+        "stat_id": 45,
+        "value": 15
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 36
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1401
+      }
+    ],
+    "type": "Corona"
+  },
+  {
+    "defense": 747,
+    "iLevel": 85,
+    "name": "Atma's Wail",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Um Rune"
+      }
+    ],
+    "sockets": 1,
+    "stats": [
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 15
+      },
+      {
+        "name": "Replenish Life",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 74,
+        "value": 10
+      },
+      {
+        "name": "Increase Maximum Mana",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 77,
+        "value": 15
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 30
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 73,
+        "value": 50
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 160,
+          "min": 120
+        },
+        "stat_id": 16,
+        "value": 146
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "stat_id": 80,
+        "value": 20
+      },
+      {
+        "corrupted": 1,
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 2
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 30
+      },
+      {
+        "name": "Defense",
+        "stat_id": 214,
+        "value": 16
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 50
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1917
+      }
+    ],
+    "type": "Embossed Plate"
+  },
+  {
+    "defense": 168,
+    "iLevel": 88,
+    "name": "Griffon's Eye",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 85,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Minimum Lightning Damage",
+            "range": {
+              "max": 74,
+              "min": 1
+            },
+            "stat_id": 50,
+            "value": 1
+          },
+          {
+            "name": "to Maximum Lightning Damage",
+            "range": {
+              "max": 74,
+              "min": 1
+            },
+            "stat_id": 51,
+            "value": 74
+          },
+          {
+            "name": "to Enemy Lightning Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 334,
+            "value": 5
+          },
+          {
+            "name": "to Lightning Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 330,
+            "value": 4
+          },
+          {
+            "chance": 100,
+            "level": 47,
+            "name": "100% Chance to cast level 47 Chain Lightning when you Die"
+          }
+        ],
+        "type": "Jewel"
+      },
+      {
+        "iLevel": 85,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Minimum Lightning Damage",
+            "range": {
+              "max": 74,
+              "min": 1
+            },
+            "stat_id": 50,
+            "value": 1
+          },
+          {
+            "name": "to Maximum Lightning Damage",
+            "range": {
+              "max": 74,
+              "min": 1
+            },
+            "stat_id": 51,
+            "value": 74
+          },
+          {
+            "name": "to Enemy Lightning Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 334,
+            "value": 5
+          },
+          {
+            "name": "to Lightning Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 330,
+            "value": 4
+          },
+          {
+            "chance": 100,
+            "level": 41,
+            "name": "100% Chance to cast level 41 Nova when you Level-Up"
+          }
+        ],
+        "type": "Jewel"
+      }
+    ],
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Defense",
+        "range": {
+          "max": 200,
+          "min": 100
+        },
+        "stat_id": 31,
+        "value": 111
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 25
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "to Lightning Skill Damage",
+        "range": {
+          "max": 15,
+          "min": 10
+        },
+        "stat_id": 330,
+        "value": 11
+      },
+      {
+        "name": "to Enemy Lightning Resistance",
+        "range": {
+          "max": 20,
+          "min": 15
+        },
+        "stat_id": 334,
+        "value": 20
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 32
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1448
+      }
+    ],
+    "type": "Diadem"
+  },
+  {
+    "defense": 53,
+    "iLevel": 99,
+    "name": "Raven Veil",
+    "quality": "Rare",
+    "sockets": 1,
+    "stats": [
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 11
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 11
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 11
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 21
+      },
+      {
+        "name": "to Amazon Skill Levels",
+        "skill": "Necromancer Skills",
+        "value": 2
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 20
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 32
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1334
+      }
+    ],
+    "type": "Diadem"
+  },
+  {
+    "defense": 279,
+    "iLevel": 85,
+    "name": "Skin of the Vipermagi",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Um Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Um Rune"
+      }
+    ],
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Enhanced Defense",
+        "stat_id": 16,
+        "value": 120
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 39,
+        "value": 25
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 41,
+        "value": 25
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 43,
+        "value": 25
+      },
+      {
+        "name": "Poison Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 45,
+        "value": 25
+      },
+      {
+        "corrupted": 1,
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 40
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "range": {
+          "max": 8,
+          "min": 5
+        },
+        "stat_id": 35,
+        "value": 6
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 42
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1777
+      }
+    ],
+    "type": "Serpentskin Armor"
+  },
+  {
+    "iLevel": 92,
+    "name": "Fathom",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 95,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 4
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 4
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 37,
+            "name": "100% Chance to cast level 37 Blizzard when you Die"
+          }
+        ],
+        "type": "Jewel"
+      },
+      {
+        "iLevel": 89,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 3
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 5
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 43,
+            "name": "100% Chance to cast level 43 Frost Nova when you Level-Up"
+          }
+        ],
+        "type": "Jewel"
+      },
+      {
+        "iLevel": 86,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 4
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 4
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 43,
+            "name": "100% Chance to cast level 43 Frost Nova when you Level-Up"
+          }
+        ],
+        "type": "Jewel"
+      }
+    ],
+    "sockets": 3,
+    "stats": [
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 3
+      },
+      {
+        "name": "to Cold Skill Damage",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 331,
+        "value": 27
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 30
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 40,
+          "min": 25
+        },
+        "stat_id": 39,
+        "value": 33
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 40,
+          "min": 25
+        },
+        "stat_id": 41,
+        "value": 39
+      },
+      {
+        "name": "Life after each Kill",
+        "range": {
+          "max": 5,
+          "min": 2
+        },
+        "stat_id": 86,
+        "value": 4
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 32
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1500
+      }
+    ],
+    "type": "Dimensional Shard"
+  },
+  {
+    "iLevel": 89,
+    "isRuneword": true,
+    "quality": "Normal",
+    "runeword": "Doom",
+    "socketed": [
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Hel Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Ohm Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Um Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Lo Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Cham Rune"
+      }
+    ],
+    "sockets": 5,
+    "stats": [
+      {
+        "name": "% Enhanced Damage",
+        "range": {
+          "max": 330,
+          "min": 290
+        },
+        "value": 306
+      },
+      {
+        "name": "Level 12 Holy Freeze Aura When Equipped"
+      },
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 45
+      },
+      {
+        "name": "Prevent Monster Heal",
+        "stat_id": 117,
+        "value": 1
+      },
+      {
+        "name": "to Enemy Cold Resistance",
+        "range": {
+          "max": 50,
+          "min": 30
+        },
+        "stat_id": 335,
+        "value": 39
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 2
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Berserker Axe"
+  },
+  {
+    "defense": 139,
+    "iLevel": 88,
+    "name": "Stormshield",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Physical Damage Taken Reduced by",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 36,
+        "value": 28
+      },
+      {
+        "name": "to Strength",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "value": 21
+      },
+      {
+        "name": "Faster Block Rate",
+        "stat_id": 102,
+        "value": 35
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 25
+      },
+      {
+        "name": "Increased Chance of Blocking",
+        "stat_id": 20,
+        "value": 25
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 50,
+          "min": 40
+        },
+        "stat_id": 43,
+        "value": 49
+      },
+      {
+        "name": "Attacker Takes Lightning Damage of",
+        "range": {
+          "max": 250,
+          "min": 150
+        },
+        "stat_id": 128,
+        "value": 170
+      },
+      {
+        "corrupted": 1,
+        "name": "Increase Maximum Life",
+        "stat_id": 76,
+        "value": 4
+      },
+      {
+        "name": "Indestructible",
+        "stat_id": 152,
+        "value": 1
+      },
+      {
+        "name": "Defense",
+        "stat_id": 214,
+        "value": 30
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 43
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1769
+      }
+    ],
+    "type": "Monarch"
+  },
+  {
+    "defense": 337,
+    "iLevel": 85,
+    "name": "Cerebus",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 140,
+          "min": 130
+        },
+        "stat_id": 16,
+        "value": 131
+      },
+      {
+        "name": "Bonus to Attack Rating",
+        "range": {
+          "max": 120,
+          "min": 80
+        },
+        "stat_id": 119,
+        "value": 85
+      },
+      {
+        "name": "Chance of Open Wounds",
+        "stat_id": 135,
+        "value": 33
+      },
+      {
+        "name": "+1 to Feral Rage",
+        "range": {
+          "max": 2,
+          "min": 1
+        },
+        "skill": "Feral Rage",
+        "value": 1
+      },
+      {
+        "name": "Deadly Strike",
+        "stat_id": 141,
+        "value": 33
+      },
+      {
+        "name": "+1 to Hunger",
+        "range": {
+          "max": 2,
+          "min": 1
+        },
+        "skill": "Hunger",
+        "value": 1
+      },
+      {
+        "corrupted": 1,
+        "name": "Life stolen per hit",
+        "stat_id": 60,
+        "value": 14
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Shapeshifting (Druid)",
+        "value": 4
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 57
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1767
+      }
+    ],
+    "type": "Blood Spirit"
+  },
+  {
+    "defense": 52,
+    "iLevel": 85,
+    "name": "Frostburn",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Defense",
+        "range": {
+          "max": 40,
+          "min": 20
+        },
+        "stat_id": 31,
+        "value": 34
+      },
+      {
+        "name": "to Minimum Fire Damage",
+        "range": {
+          "max": 28,
+          "min": 14
+        },
+        "stat_id": 48,
+        "value": 14
+      },
+      {
+        "name": "to Maximum Fire Damage",
+        "range": {
+          "max": 28,
+          "min": 14
+        },
+        "stat_id": 49,
+        "value": 28
+      },
+      {
+        "name": "Increase Maximum Mana",
+        "range": {
+          "max": 25,
+          "min": 15
+        },
+        "stat_id": 77,
+        "value": 16
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 16,
+        "value": 18
+      },
+      {
+        "name": "to Enemy Cold Resistance",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 335,
+        "value": 10
+      },
+      {
+        "name": "to Enemy Fire Resistance",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 333,
+        "value": 8
+      },
+      {
+        "name": "to Minimum Cold Damage",
+        "stat_id": 54,
+        "value": 6
+      },
+      {
+        "name": "to Maximum Cold Damage",
+        "stat_id": 55,
+        "value": 22
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 56,
+        "value": 50
+      },
+      {
+        "corrupted": 1,
+        "name": "Faster Block Rate",
+        "stat_id": 102,
+        "value": 20
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 64
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1718
+      }
+    ],
+    "type": "Gauntlets"
+  },
+  {
+    "iLevel": 99,
+    "name": "Grim Wand of Life Tap",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "+1 to Attract",
+        "skill": "Attract",
+        "value": 1
+      },
+      {
+        "charges": "(27\/105 Charges)",
+        "level": 6,
+        "skill": "Life Tap"
+      }
+    ],
+    "type": "Grim Wand"
+  },
+  {
+    "defense": 88,
+    "iLevel": 99,
+    "name": "Laying of Hands",
+    "quality": "Set",
+    "set": "The Disciple",
+    "stats": [
+      {
+        "name": "Defense",
+        "range": {
+          "max": 50,
+          "min": 25
+        },
+        "stat_id": 31,
+        "value": 28
+      },
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 20
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 50,
+          "min": 30
+        },
+        "stat_id": 39,
+        "value": 38
+      },
+      {
+        "name": "Damage to Demons",
+        "range": {
+          "max": 200,
+          "min": 150
+        },
+        "stat_id": 121,
+        "value": 161
+      },
+      {
+        "corrupted": 1,
+        "name": "Faster Block Rate",
+        "stat_id": 102,
+        "value": 18
+      },
+      {
+        "chance": 10,
+        "level": 13,
+        "name": "10% Chance to cast level 13 Holy Bolt on striking"
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 64
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1727
+      }
+    ],
+    "type": "Bramble Mitts"
+  },
+  {
+    "defense": 127,
+    "iLevel": 87,
+    "name": "Dracul's Grasp",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 120,
+          "min": 90
+        },
+        "stat_id": 16,
+        "value": 93
+      },
+      {
+        "name": "Life stolen per hit",
+        "range": {
+          "max": 12,
+          "min": 8
+        },
+        "stat_id": 60,
+        "value": 9
+      },
+      {
+        "name": "Chance of Open Wounds",
+        "stat_id": 135,
+        "value": 25
+      },
+      {
+        "name": "Life after each Kill",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 86,
+        "value": 8
+      },
+      {
+        "name": "to Strength",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "value": 13
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 39
+      },
+      {
+        "corrupted": 1,
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 39
+      },
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 20
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 2
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1988
+      }
+    ],
+    "type": "Vampirebone Gloves"
+  },
+  {
+    "defense": 36,
+    "iLevel": 88,
+    "name": "Tal Rasha's Fire-Spun Cloth",
+    "quality": "Set",
+    "set": "Tal Rasha's Wrappings",
+    "stats": [
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -20
+      },
+      {
+        "name": "to Mana",
+        "range": {
+          "max": 40,
+          "min": 20
+        },
+        "stat_id": 9,
+        "value": 34
+      },
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 20
+      },
+      {
+        "name": "Damage Taken Gained as Mana when Hit",
+        "stat_id": 114,
+        "value": 37
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 80,
+        "value": 20
+      },
+      {
+        "name": "Reduced Curse Duration",
+        "stat_id": 109,
+        "value": 10
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 62
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1893
+      }
+    ],
+    "type": "Mesh Belt"
+  },
+  {
+    "iLevel": 94,
+    "name": "Shadow Whorl",
+    "quality": "Rare",
+    "stats": [
+      {
+        "name": "to Strength",
+        "value": 1
+      },
+      {
+        "name": "to Mana",
+        "stat_id": 9,
+        "value": 28
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 40
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 40
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 89,
+    "name": "Ruby Jewel",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 32
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 32
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 90,
+    "name": "Rainbow Facet",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to Enemy Cold Resistance",
+        "range": {
+          "max": 5,
+          "min": 3
+        },
+        "stat_id": 335,
+        "value": 4
+      },
+      {
+        "name": "to Cold Skill Damage",
+        "range": {
+          "max": 5,
+          "min": 3
+        },
+        "stat_id": 331,
+        "value": 3
+      },
+      {
+        "name": "to Minimum Cold Damage",
+        "stat_id": 54,
+        "value": 24
+      },
+      {
+        "name": "to Maximum Cold Damage",
+        "stat_id": 55,
+        "value": 38
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 56,
+        "value": 3
+      },
+      {
+        "chance": 100,
+        "level": 37,
+        "name": "100% Chance to cast level 37 Blizzard when you Die"
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "defense": 100,
+    "iLevel": 87,
+    "name": "The Cat's Eye",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 30
+      },
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 20
+      },
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 100
+      },
+      {
+        "name": "Defense vs. Missile",
+        "stat_id": 32,
+        "value": 100
+      },
+      {
+        "name": "to Dexterity",
+        "range": {
+          "max": 35,
+          "min": 25
+        },
+        "stat_id": 2,
+        "value": 25
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "iLevel": 89,
+    "name": "Lancer's Amulet of the Sentinel",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 34
+      },
+      {
+        "corrupted": 1,
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 34
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "stat_id": 35,
+        "value": 2
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Javalin and Spear Skills (Amazon)",
+        "value": 3
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 2
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1889
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "iLevel": 87,
+    "name": "Bitter Scarab",
+    "quality": "Rare",
+    "stats": [
+      {
+        "name": "Maximum Stamina",
+        "stat_id": 11,
+        "value": 20
+      },
+      {
+        "name": "to Minimum Damage",
+        "stat_id": 21,
+        "value": 13
+      },
+      {
+        "name": "to Mana after each Kill",
+        "stat_id": 138,
+        "value": 3
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 159,
+        "value": 13
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 87,
+    "name": "Bone Heart",
+    "quality": "Rare",
+    "stats": [
+      {
+        "name": "to Strength",
+        "value": 9
+      },
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 9
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 31
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 31
+      },
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 13
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 160,
+        "value": 13
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 88,
+    "name": "Ruby Jewel",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 38
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 38
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 89,
+    "name": "Mara's Kaleidoscope",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 2
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 39,
+        "value": 22
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 41,
+        "value": 22
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 43,
+        "value": 37
+      },
+      {
+        "name": "Poison Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 45,
+        "value": 22
+      },
+      {
+        "name": "to Strength",
+        "range": {
+          "max": 8,
+          "min": 5
+        },
+        "value": 5
+      },
+      {
+        "name": "to Energy",
+        "range": {
+          "max": 8,
+          "min": 5
+        },
+        "stat_id": 1,
+        "value": 5
+      },
+      {
+        "name": "to Dexterity",
+        "range": {
+          "max": 8,
+          "min": 5
+        },
+        "stat_id": 2,
+        "value": 5
+      },
+      {
+        "name": "to Vitality",
+        "range": {
+          "max": 8,
+          "min": 5
+        },
+        "stat_id": 3,
+        "value": 5
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 37
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1479
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "iLevel": 89,
+    "name": "Argent Jewel",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 89
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 92,
+    "name": "Aureolin Jewel",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Mana after each Kill",
+        "stat_id": 138,
+        "value": 3
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 87,
+    "name": "Argent Jewel of Honor",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 85
+      },
+      {
+        "name": "Replenish Life",
+        "stat_id": 74,
+        "value": 1
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 89,
+    "name": "Ruby Jewel",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 40
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 40
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 85,
+    "name": "Scintillating Jewel",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 12
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 12
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 12
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 12
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 81,
+    "name": "Scintillating Jewel",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 13
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 13
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 13
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 13
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 89,
+    "name": "Realgar Jewel of Carnage",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 22
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 22
+      },
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 12
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 160,
+        "value": 12
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 81,
+    "name": "Storm Scarab",
+    "quality": "Rare",
+    "stats": [
+      {
+        "name": "to Strength",
+        "value": 6
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 24
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 24
+      },
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 21
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 6
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 6
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 6
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 89,
+    "name": "Rainbow Facet",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to Enemy Cold Resistance",
+        "range": {
+          "max": 5,
+          "min": 3
+        },
+        "stat_id": 335,
+        "value": 3
+      },
+      {
+        "name": "to Cold Skill Damage",
+        "range": {
+          "max": 5,
+          "min": 3
+        },
+        "stat_id": 331,
+        "value": 4
+      },
+      {
+        "name": "to Minimum Cold Damage",
+        "stat_id": 54,
+        "value": 24
+      },
+      {
+        "name": "to Maximum Cold Damage",
+        "stat_id": 55,
+        "value": 38
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 56,
+        "value": 3
+      },
+      {
+        "chance": 100,
+        "level": 37,
+        "name": "100% Chance to cast level 37 Blizzard when you Die"
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 89,
+    "name": "Jewel of Fervor",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 15
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 89,
+    "name": "Cinnabar Jewel of Carnage",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 8
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 8
+      },
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 14
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 160,
+        "value": 14
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 90,
+    "name": "Realgar Jewel of Carnage",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 22
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 22
+      },
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 14
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 160,
+        "value": 14
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 87,
+    "name": "Ruby Jewel of Freedom",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 29
+      },
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -15
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 89,
+    "name": "Rainbow Facet",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to Enemy Cold Resistance",
+        "range": {
+          "max": 5,
+          "min": 3
+        },
+        "stat_id": 335,
+        "value": 3
+      },
+      {
+        "name": "to Cold Skill Damage",
+        "range": {
+          "max": 5,
+          "min": 3
+        },
+        "stat_id": 331,
+        "value": 4
+      },
+      {
+        "name": "to Minimum Cold Damage",
+        "stat_id": 54,
+        "value": 24
+      },
+      {
+        "name": "to Maximum Cold Damage",
+        "stat_id": 55,
+        "value": 38
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 56,
+        "value": 3
+      },
+      {
+        "chance": 100,
+        "level": 43,
+        "name": "100% Chance to cast level 43 Frost Nova when you Level-Up"
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 89,
+    "name": "Rainbow Facet",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to Minimum Lightning Damage",
+        "range": {
+          "max": 74,
+          "min": 1
+        },
+        "stat_id": 50,
+        "value": 1
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "range": {
+          "max": 74,
+          "min": 1
+        },
+        "stat_id": 51,
+        "value": 74
+      },
+      {
+        "name": "to Enemy Lightning Resistance",
+        "range": {
+          "max": 5,
+          "min": 3
+        },
+        "stat_id": 334,
+        "value": 4
+      },
+      {
+        "name": "to Lightning Skill Damage",
+        "range": {
+          "max": 5,
+          "min": 3
+        },
+        "stat_id": 330,
+        "value": 5
+      },
+      {
+        "chance": 100,
+        "level": 41,
+        "name": "100% Chance to cast level 41 Nova when you Level-Up"
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 80,
+    "name": "Jewel of Fire",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Minimum Fire Damage",
+        "stat_id": 48,
+        "value": 6
+      },
+      {
+        "name": "to Maximum Fire Damage",
+        "stat_id": 49,
+        "value": 12
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 87,
+    "name": "Fungal Grand Charm of Strength",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Strength",
+        "value": 3
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Poison and Bone Skills (Necromancer)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 88,
+    "name": "Chilling Grand Charm of Vita",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 38
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 91,
+    "name": "Fine Small Charm of Fortune",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 17
+      },
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 2
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "stat_id": 80,
+        "value": 4
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 160,
+        "value": 2
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 85,
+    "name": "Fine Small Charm of Strength",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Strength",
+        "value": 1
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 15
+      },
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 2
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 160,
+        "value": 2
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 89,
+    "name": "Small Charm of Greed",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Extra Gold from Monsters",
+        "stat_id": 79,
+        "value": 6
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 89,
+    "name": "Fine Small Charm of Lightning",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 19
+      },
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 3
+      },
+      {
+        "name": "to Minimum Lightning Damage",
+        "stat_id": 50,
+        "value": 1
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "stat_id": 51,
+        "value": 10
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 160,
+        "value": 3
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 89,
+    "name": "Cobalt Small Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 8
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 89,
+    "name": "Chilling Grand Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 81,
+    "name": "Chilling Grand Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 92,
+    "name": "Chilling Grand Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 82,
+    "name": "Chilling Grand Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 81,
+    "name": "Chilling Grand Charm of Winter",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Minimum Cold Damage",
+        "stat_id": 54,
+        "value": 6
+      },
+      {
+        "name": "to Maximum Cold Damage",
+        "stat_id": 55,
+        "value": 9
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 56,
+        "value": 25
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 91,
+    "name": "Chilling Grand Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 85,
+    "name": "Gheed's Fortune",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "range": {
+          "max": 40,
+          "min": 20
+        },
+        "stat_id": 80,
+        "value": 39
+      },
+      {
+        "name": "Extra Gold from Monsters",
+        "range": {
+          "max": 160,
+          "min": 80
+        },
+        "stat_id": 79,
+        "value": 154
+      },
+      {
+        "name": "Reduces all Vendor Prices",
+        "range": {
+          "max": 15,
+          "min": 10
+        },
+        "stat_id": 87,
+        "value": 10
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 81,
+    "name": "Numbing Large Charm of Vita",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 27
+      },
+      {
+        "name": "to Cold Skill Damage",
+        "stat_id": 331,
+        "value": 3
+      }
+    ],
+    "type": "Large Charm"
+  },
+  {
+    "iLevel": 89,
+    "name": "Numbing Large Charm of Inertia",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 5
+      },
+      {
+        "name": "to Cold Skill Damage",
+        "stat_id": 331,
+        "value": 3
+      }
+    ],
+    "type": "Large Charm"
+  },
+  {
+    "iLevel": 85,
+    "name": "Gheed's Fortune",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "range": {
+          "max": 40,
+          "min": 20
+        },
+        "stat_id": 80,
+        "value": 40
+      },
+      {
+        "name": "Extra Gold from Monsters",
+        "range": {
+          "max": 160,
+          "min": 80
+        },
+        "stat_id": 79,
+        "value": 125
+      },
+      {
+        "name": "Reduces all Vendor Prices",
+        "range": {
+          "max": 15,
+          "min": 10
+        },
+        "stat_id": 87,
+        "value": 12
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 91,
+    "name": "Sparking Grand Charm of Life",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 19
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Lightning Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 85,
+    "name": "Sparking Grand Charm of Life",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 18
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Lightning Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 88,
+    "name": "Chilling Grand Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 89,
+    "name": "Captain's Grand Charm of Substinence",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 24
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Offensive Auras (Paladin)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 89,
+    "name": "Amber Small Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 11
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 89,
+    "name": "Emerald Small Charm of Vita",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 17
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 10
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 89,
+    "name": "Shimmering Small Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 5
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 5
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 5
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 88,
+    "name": "Garnet Small Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 8
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 87,
+    "name": "Shimmering Small Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 4
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 4
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 4
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 4
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 99,
+    "quality": "Normal",
+    "quantity": 1,
+    "type": "Ancient Bone Fragments"
+  },
+  {
+    "iLevel": 94,
+    "name": "Chilling Grand Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 12
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 85,
+    "name": "Chilling Grand Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 12
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 88,
+    "name": "Chilling Grand Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 12
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 88,
+    "name": "Russet Small Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 7
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 85,
+    "name": "Small Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 80,
+    "name": "Small Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 82,
+    "name": "Small Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 87,
+    "name": "Small Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 89,
+    "name": "Small Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 88,
+    "name": "Coral Small Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 9
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 89,
+    "name": "Sapphire Small Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 11
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 88,
+    "name": "Gheed's Fortune",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "range": {
+          "max": 40,
+          "min": 20
+        },
+        "stat_id": 80,
+        "value": 34
+      },
+      {
+        "name": "Extra Gold from Monsters",
+        "range": {
+          "max": 160,
+          "min": 80
+        },
+        "stat_id": 79,
+        "value": 87
+      },
+      {
+        "name": "Reduces all Vendor Prices",
+        "range": {
+          "max": 15,
+          "min": 10
+        },
+        "stat_id": 87,
+        "value": 11
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 94,
+    "name": "Ruby Small Charm of Shock",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 11
+      },
+      {
+        "name": "to Minimum Lightning Damage",
+        "stat_id": 50,
+        "value": 1
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "stat_id": 51,
+        "value": 4
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 85,
+    "name": "Emerald Small Charm of Good Luck",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 11
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "stat_id": 80,
+        "value": 7
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 85,
+    "name": "Small Charm of Good Luck",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "stat_id": 80,
+        "value": 7
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 85,
+    "name": "Fine Small Charm of Strength",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Strength",
+        "value": 1
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 14
+      },
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 3
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 160,
+        "value": 3
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 88,
+    "name": "Ruby Small Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 10
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 89,
+    "location": "Inventory",
+    "name": "Numbing Large Charm of Substinence",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 23
+      },
+      {
+        "name": "to Cold Skill Damage",
+        "stat_id": 331,
+        "value": 4
+      }
+    ],
+    "type": "Large Charm"
+  },
+  {
+    "iLevel": 89,
+    "location": "Inventory",
+    "name": "Jade Small Charm of Vita",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 19
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 8
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 85,
+    "location": "Inventory",
+    "name": "Lapis Small Charm of Substinence",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 11
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 6
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 99,
+    "location": "Inventory",
+    "name": "Annihilus",
+    "quality": "Unique",
+    "stats": [
+      {
+        "corrupted": 1,
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 2
+      },
+      {
+        "name": "to Vitality",
+        "range": {
+          "max": 60,
+          "min": 30
+        },
+        "stat_id": 3,
+        "value": 50
+      },
+      {
+        "name": "to Energy",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 1,
+        "value": 12
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 39,
+        "value": 13
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 41,
+        "value": 13
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 43,
+        "value": 13
+      },
+      {
+        "name": "Poison Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 45,
+        "value": 13
+      },
+      {
+        "name": "to Experience Gained",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 85,
+        "value": 7
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 27
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1280
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 477,
+        "value": 10
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 57,
+    "location": "Inventory",
+    "quality": "Normal",
+    "type": "Horadric Cube"
+  },
+  {
+    "iLevel": 99,
+    "location": "Inventory",
+    "name": "Hellfire Torch",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to Vitality",
+        "range": {
+          "max": 60,
+          "min": 30
+        },
+        "stat_id": 3,
+        "value": 58
+      },
+      {
+        "name": "to Energy",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 1,
+        "value": 15
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 39,
+        "value": 18
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 41,
+        "value": 18
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 43,
+        "value": 18
+      },
+      {
+        "name": "Poison Resist",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 45,
+        "value": 18
+      },
+      {
+        "name": "to Light Radius",
+        "range": {
+          "max": 8,
+          "min": 4
+        },
+        "stat_id": 89,
+        "value": 5
+      },
+      {
+        "name": "to Amazon Skill Levels",
+        "skill": "Sorceress Skills",
+        "value": 2
+      }
+    ],
+    "type": "Large Charm"
+  },
+  {
+    "iLevel": 90,
+    "location": "Inventory",
+    "name": "Chilling Grand Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 12
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 89,
+    "location": "Inventory",
+    "name": "Chilling Grand Charm of Substinence",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 31
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 89,
+    "location": "Inventory",
+    "name": "Chilling Grand Charm of Substinence",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 24
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 80,
+    "location": "Inventory",
+    "name": "Chilling Grand Charm of Vita",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 38
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 66,
+    "location": "Inventory",
+    "name": "Chilling Grand Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 12
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 87,
+    "location": "Inventory",
+    "name": "Emerald Small Charm of Good Luck",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 10
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "stat_id": 80,
+        "value": 6
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 88,
+    "location": "Inventory",
+    "name": "Beryl Small Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 5
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 89,
+    "location": "Inventory",
+    "name": "Viridian Small Charm of Substinence",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 11
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 6
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 89,
+    "location": "Inventory",
+    "name": "Sapphire Small Charm of Good Luck",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 11
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "stat_id": 80,
+        "value": 7
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 87,
+    "location": "Inventory",
+    "name": "Viridian Small Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 7
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 5
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 85,
+    "location": "Inventory",
+    "name": "Sapphire Small Charm of Substinence",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 13
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 10
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 91,
+    "location": "Inventory",
+    "name": "Chilling Grand Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 12
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 91,
+    "location": "Inventory",
+    "name": "Chilling Grand Charm of Vita",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 40
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 88,
+    "location": "Inventory",
+    "name": "Chilling Grand Charm of Balance",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 12
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 89,
+    "location": "Inventory",
+    "name": "Chilling Grand Charm of Substinence",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 33
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Cold Skills (Sorceress)",
+        "value": 1
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "defense": 329,
+    "iLevel": 89,
+    "location": "Equip",
+    "name": "Nightwing's Veil",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 89,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 5
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 5
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 37,
+            "name": "100% Chance to cast level 37 Blizzard when you Die"
+          }
+        ],
+        "type": "Jewel"
+      },
+      {
+        "iLevel": 92,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 5
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 5
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 37,
+            "name": "100% Chance to cast level 37 Blizzard when you Die"
+          }
+        ],
+        "type": "Jewel"
+      },
+      {
+        "iLevel": 85,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 5
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 5
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 37,
+            "name": "100% Chance to cast level 37 Blizzard when you Die"
+          }
+        ],
+        "type": "Jewel"
+      }
+    ],
+    "sockets": 3,
+    "stats": [
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 120,
+          "min": 90
+        },
+        "stat_id": 16,
+        "value": 106
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 2
+      },
+      {
+        "name": "to Dexterity",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 2,
+        "value": 16
+      },
+      {
+        "name": "Cold Absorb",
+        "range": {
+          "max": 9,
+          "min": 5
+        },
+        "stat_id": 149,
+        "value": 7
+      },
+      {
+        "name": "Half Freeze Duration",
+        "stat_id": 118,
+        "value": 1
+      },
+      {
+        "name": "to Cold Skill Damage",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 331,
+        "value": 12
+      },
+      {
+        "name": "Requirements",
+        "stat_id": 91,
+        "value": -50
+      },
+      {
+        "name": "to Enemy Cold Resistance",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 335,
+        "value": 6
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 32
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1485
+      }
+    ],
+    "type": "Spired Helm"
+  },
+  {
+    "iLevel": 94,
+    "location": "Equip",
+    "name": "Grim Noose",
+    "quality": "Crafted",
+    "stats": [
+      {
+        "name": "to Mana",
+        "stat_id": 9,
+        "value": 14
+      },
+      {
+        "name": "Regenerate Mana",
+        "stat_id": 27,
+        "value": 6
+      },
+      {
+        "corrupted": 1,
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 40
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 11
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 11
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 11
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "stat_id": 80,
+        "value": 23
+      },
+      {
+        "name": "to Amazon Skill Levels",
+        "skill": "Sorceress Skills",
+        "value": 2
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 36
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1447
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "defense": 1341,
+    "iLevel": 89,
+    "location": "Equip",
+    "name": "Que-Hegan's Wisdon",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 85,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 5
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 5
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 43,
+            "name": "100% Chance to cast level 43 Frost Nova when you Level-Up"
+          }
+        ],
+        "type": "Jewel"
+      },
+      {
+        "iLevel": 89,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 5
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 5
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 43,
+            "name": "100% Chance to cast level 43 Frost Nova when you Level-Up"
+          }
+        ],
+        "type": "Jewel"
+      },
+      {
+        "iLevel": 88,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 5
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 5
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 43,
+            "name": "100% Chance to cast level 43 Frost Nova when you Level-Up"
+          }
+        ],
+        "type": "Jewel"
+      }
+    ],
+    "sockets": 3,
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 20
+      },
+      {
+        "name": "to Mana after each Kill",
+        "range": {
+          "max": 9,
+          "min": 6
+        },
+        "stat_id": 138,
+        "value": 3
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "range": {
+          "max": 10,
+          "min": 6
+        },
+        "stat_id": 35,
+        "value": 9
+      },
+      {
+        "name": "to Energy",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 1,
+        "value": 24
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 20
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 160,
+          "min": 140
+        },
+        "stat_id": 16,
+        "value": 155
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 2
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 32
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1493
+      }
+    ],
+    "type": "Archon Plate"
+  },
+  {
+    "iLevel": 85,
+    "location": "Equip",
+    "name": "Bul Katho's Wedding Band",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "Life stolen per hit",
+        "range": {
+          "max": 6,
+          "min": 4
+        },
+        "stat_id": 60,
+        "value": 5
+      },
+      {
+        "name": "Maximum Stamina",
+        "stat_id": 11,
+        "value": 50
+      },
+      {
+        "corrupted": 1,
+        "name": "Extra Gold from Monsters",
+        "stat_id": 79,
+        "value": 42
+      },
+      {
+        "name": "to Life",
+        "stat_id": 216,
+        "value": 4
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 60
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1700
+      }
+    ],
+    "type": "Ring"
+  },
+  {
+    "iLevel": 90,
+    "location": "Equip",
+    "name": "Havoc Whorl",
+    "quality": "Rare",
+    "stats": [
+      {
+        "corrupted": 1,
+        "name": "to Strength",
+        "value": 28
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 16
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 13
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "Poison Length Reduced by",
+        "stat_id": 110,
+        "value": 25
+      },
+      {
+        "name": "to Mana after each Kill",
+        "stat_id": 138,
+        "value": 1
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 68
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1265
+      }
+    ],
+    "type": "Ring"
+  },
+  {
+    "defense": 186,
+    "iLevel": 88,
+    "location": "Equip",
+    "name": "Waterwalk",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Faster Block Rate",
+        "stat_id": 102,
+        "value": 20
+      },
+      {
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 30
+      },
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 15
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 210,
+          "min": 180
+        },
+        "stat_id": 16,
+        "value": 183
+      },
+      {
+        "name": "to Life",
+        "range": {
+          "max": 65,
+          "min": 45
+        },
+        "stat_id": 7,
+        "value": 49
+      },
+      {
+        "name": "Maximum Stamina",
+        "stat_id": 11,
+        "value": 40
+      },
+      {
+        "name": "to Maximum Fire Resist",
+        "stat_id": 40,
+        "value": 5
+      },
+      {
+        "name": "Heal Stamina Plus",
+        "stat_id": 28,
+        "value": 50
+      },
+      {
+        "corrupted": 1,
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 10
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 35
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1825
+      }
+    ],
+    "type": "Scarabshell Boots"
+  },
+  {
+    "defense": 135,
+    "iLevel": 87,
+    "location": "Equip",
+    "name": "Occultist",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Hit Blinds Target",
+        "stat_id": 113,
+        "value": 1
+      },
+      {
+        "name": "Reduced Curse Duration",
+        "range": {
+          "max": 35,
+          "min": 25
+        },
+        "stat_id": 109,
+        "value": 26
+      },
+      {
+        "name": "Increase Maximum Mana",
+        "range": {
+          "max": 35,
+          "min": 25
+        },
+        "stat_id": 77,
+        "value": 34
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 20
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 100,
+          "min": 80
+        },
+        "stat_id": 16,
+        "value": 97
+      },
+      {
+        "corrupted": 1,
+        "name": "Faster Block Rate",
+        "stat_id": 102,
+        "value": 11
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 64
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1724
+      }
+    ],
+    "type": "Crusader Gauntlets"
+  },
+  {
+    "iLevel": 68,
+    "isRuneword": true,
+    "quality": "Superior",
+    "runeword": "Call to Arms",
+    "socketed": [
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Amn Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Ral Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Mal Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Ist Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Ohm Rune"
+      }
+    ],
+    "sockets": 5,
+    "stats": [
+      {
+        "name": "Increased Attack Speed",
+        "stat_id": 93,
+        "value": 40
+      },
+      {
+        "name": "% Enhanced Damage",
+        "range": {
+          "max": 240,
+          "min": 200
+        },
+        "value": 222
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "+5 to Battle Command",
+        "range": {
+          "max": 6,
+          "min": 2
+        },
+        "skill": "Battle Command",
+        "value": 5
+      },
+      {
+        "name": "+3 to Battle Orders",
+        "range": {
+          "max": 6,
+          "min": 2
+        },
+        "skill": "Battle Orders",
+        "value": 3
+      },
+      {
+        "name": "+1 to Battle Cry",
+        "range": {
+          "max": 3,
+          "min": 1
+        },
+        "skill": "Battle Cry",
+        "value": 1
+      },
+      {
+        "name": "Replenish Life",
+        "stat_id": 74,
+        "value": 12
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 2
+      },
+      {
+        "name": "Increase Maximum Durability",
+        "stat_id": 75,
+        "value": 14
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Flail"
+  },
+  {
+    "defense": 315,
+    "iLevel": 67,
+    "name": "Lidless Wall",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 1,
+        "isGem": true,
+        "quality": "Normal",
+        "type": "Perfect Diamond"
+      }
+    ],
+    "sockets": 1,
+    "stats": [
+      {
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 1
+      },
+      {
+        "name": "to All Skills",
+        "range": {
+          "max": 2,
+          "min": 1
+        },
+        "stat_id": 127,
+        "value": 2
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 20
+      },
+      {
+        "name": "to Mana after each Kill",
+        "range": {
+          "max": 6,
+          "min": 4
+        },
+        "stat_id": 138,
+        "value": 5
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 130,
+          "min": 80
+        },
+        "stat_id": 16,
+        "value": 109
+      },
+      {
+        "name": "to Energy",
+        "stat_id": 1,
+        "value": 10
+      },
+      {
+        "name": "Increase Maximum Mana",
+        "stat_id": 77,
+        "value": 10
+      },
+      {
+        "corrupted": 1,
+        "name": "Regenerate Mana",
+        "stat_id": 27,
+        "value": 16
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 40
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1720
+      }
+    ],
+    "type": "Grim Shield"
+  },
+  {
+    "defense": 122,
+    "iLevel": 87,
+    "location": "Equip",
+    "name": "Arachnid Mesh",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 120,
+          "min": 90
+        },
+        "stat_id": 16,
+        "value": 94
+      },
+      {
+        "name": "Faster Cast Rate",
+        "range": {
+          "max": 20,
+          "min": 10
+        },
+        "stat_id": 105,
+        "value": 15
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "Slows Target by",
+        "stat_id": 150,
+        "value": 20
+      },
+      {
+        "name": "Increase Maximum Mana",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 77,
+        "value": 7
+      },
+      {
+        "corrupted": 1,
+        "name": "to Strength",
+        "value": 6
+      },
+      {
+        "corrupted": 1,
+        "name": "to Energy",
+        "stat_id": 1,
+        "value": 6
+      },
+      {
+        "corrupted": 1,
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 6
+      },
+      {
+        "corrupted": 1,
+        "name": "to Vitality",
+        "stat_id": 3,
+        "value": 6
+      },
+      {
+        "charges": "(31\/31 Charges)",
+        "level": 3,
+        "skill": "Venom"
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 65
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1650
+      }
+    ],
+    "type": "Spiderweb Sash"
+  },
+  {
+    "iLevel": 92,
+    "location": "Equip",
+    "name": "Fathom",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 89,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 5
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 5
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 43,
+            "name": "100% Chance to cast level 43 Frost Nova when you Level-Up"
+          }
+        ],
+        "type": "Jewel"
+      },
+      {
+        "iLevel": 88,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 5
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 5
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 37,
+            "name": "100% Chance to cast level 37 Blizzard when you Die"
+          }
+        ],
+        "type": "Jewel"
+      },
+      {
+        "iLevel": 85,
+        "name": "Rainbow Facet",
+        "quality": "Unique",
+        "stats": [
+          {
+            "name": "to Enemy Cold Resistance",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 335,
+            "value": 5
+          },
+          {
+            "name": "to Cold Skill Damage",
+            "range": {
+              "max": 5,
+              "min": 3
+            },
+            "stat_id": 331,
+            "value": 5
+          },
+          {
+            "name": "to Minimum Cold Damage",
+            "stat_id": 54,
+            "value": 24
+          },
+          {
+            "name": "to Maximum Cold Damage",
+            "stat_id": 55,
+            "value": 38
+          },
+          {
+            "name": "an evil force",
+            "stat_id": 56,
+            "value": 3
+          },
+          {
+            "chance": 100,
+            "level": 37,
+            "name": "100% Chance to cast level 37 Blizzard when you Die"
+          }
+        ],
+        "type": "Jewel"
+      }
+    ],
+    "sockets": 3,
+    "stats": [
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 3
+      },
+      {
+        "name": "to Cold Skill Damage",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 331,
+        "value": 26
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 30
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 40,
+          "min": 25
+        },
+        "stat_id": 39,
+        "value": 32
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 40,
+          "min": 25
+        },
+        "stat_id": 41,
+        "value": 40
+      },
+      {
+        "name": "Life after each Kill",
+        "range": {
+          "max": 5,
+          "min": 2
+        },
+        "stat_id": 86,
+        "value": 2
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 32
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1485
+      }
+    ],
+    "type": "Dimensional Shard"
+  },
+  {
+    "defense": 259,
+    "iLevel": 87,
+    "location": "Equip",
+    "name": "Kerke's Sanctuary",
+    "quality": "Unique",
+    "socketed": [
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Um Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Um Rune"
+      }
+    ],
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Physical Damage Taken Reduced by",
+        "range": {
+          "max": 18,
+          "min": 14
+        },
+        "stat_id": 34,
+        "value": 15
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "range": {
+          "max": 18,
+          "min": 14
+        },
+        "stat_id": 35,
+        "value": 17
+      },
+      {
+        "name": "Replenish Life",
+        "stat_id": 74,
+        "value": 25
+      },
+      {
+        "name": "Enhanced Defense",
+        "range": {
+          "max": 240,
+          "min": 180
+        },
+        "stat_id": 16,
+        "value": 229
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 73,
+        "value": 100
+      },
+      {
+        "name": "Increased Chance of Blocking",
+        "stat_id": 20,
+        "value": 30
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 39,
+        "value": 23
+      },
+      {
+        "name": "Lightning Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 41,
+        "value": 23
+      },
+      {
+        "name": "Cold Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 43,
+        "value": 23
+      },
+      {
+        "name": "Poison Resist",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 45,
+        "value": 23
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "Faster Block Rate",
+        "stat_id": 102,
+        "value": 20
+      },
+      {
+        "corrupted": 1,
+        "name": "Cannot Be Frozen",
+        "stat_id": 153,
+        "value": 1
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 45
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1838
+      }
+    ],
+    "type": "Pavise"
+  },
+  {
+    "iLevel": 80,
+    "location": "Inventory",
+    "name": "Jewel",
+    "quality": "Magic",
+    "type": "Jewel",
+    "unidentified": true
+  }
+]

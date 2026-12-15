@@ -1,5 +1,5 @@
 # docker-compose.yml
-version: '3.8'
+version: "3.8"
 
 services:
   # Option 1: Combined service (recommended for process monitoring)
@@ -11,19 +11,28 @@ services:
       - memory_dumps:/memory_dumps
       - /tmp/.X11-unix:/tmp/.X11-unix:rw
     ports:
-      - "5901:5901"   # VNC server
-      - "8089:8080"   # Web VNC (optional)
-      - "3000:3000"   # Health check endpoint
-      - "8765:8765"   # MCP server (for Claude Desktop)
+      - "5901:5901" # VNC server
+      - "8086:8080" # Web VNC (optional)
+      - "3000:3000" # Health check endpoint
+      - "8765:8765" # MCP server (for Claude Desktop)
+      - "4444:4444" # GDB remote debugging port
     environment:
       - DISPLAY=:1
       - VNC_HOST=localhost
       - VNC_PORT=5901
-    privileged: true  # Needed for memory access
+      - DEBUG_MODE=${DEBUG_MODE:-none} # Options: none, gdb, gdbserver, gdb-remote, winedbg, attach
+      - GDB_PORT=4444
+    privileged: true # Needed for memory access
     cap_add:
-      - SYS_PTRACE  # Required for memory scanning
+      - SYS_PTRACE # Required for memory scanning
     healthcheck:
-      test: ["CMD", "sh", "-c", "pgrep -f Game.exe && curl -f http://localhost:3000/health"]
+      test:
+        [
+          "CMD",
+          "sh",
+          "-c",
+          "pgrep -f Game.exe && curl -f http://localhost:3000/health",
+        ]
       interval: 30s
       timeout: 10s
       retries: 3

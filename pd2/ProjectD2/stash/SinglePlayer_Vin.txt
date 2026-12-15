@@ -1,0 +1,25 @@
+[
+  {
+    "iLevel": 1,
+    "location": "Equip",
+    "quality": "Inferior",
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+1 to Fire Bolt",
+        "skill": "Fire Bolt",
+        "value": 1
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Short Staff"
+  }
+]

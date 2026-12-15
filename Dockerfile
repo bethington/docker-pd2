@@ -7,6 +7,7 @@ ENV DEBIAN_FRONTEND=noninteractive
 RUN dpkg --add-architecture i386 && \
     apt-get update && apt-get install -y \
     wine32 \
+    wine32-tools \
     winetricks \
     x11vnc \
     xvfb \
@@ -17,6 +18,8 @@ RUN dpkg --add-architecture i386 && \
     curl \
     unzip \
     gdb \
+    gdbserver \
+    mingw-w64-tools \
     strace \
     ltrace \
     psmisc \
@@ -73,6 +76,11 @@ RUN mkdir -p /root/.fluxbox && \
 COPY start_diablo2.sh /usr/local/bin/
 RUN chmod +x /usr/local/bin/start_diablo2.sh
 
+# Copy debugging scripts
+COPY debug_diablo2.sh /usr/local/bin/
+RUN chmod +x /usr/local/bin/debug_diablo2.sh
+COPY .gdbinit /root/.gdbinit
+
 # Copy monitoring script
 COPY diablo2_monitor.py /usr/local/bin/
 COPY diablo2_mcp_server.py /usr/local/bin/
@@ -85,7 +93,8 @@ COPY pd2/ /game/pd2/
 # 8080 - Web VNC interface (optional)  
 # 3000 - HTTP health check endpoint
 # 8765 - MCP server (HTTP/SSE transport for Claude Desktop)
-EXPOSE 5901 8080 3000 8765
+# 4444 - GDB remote debugging port
+EXPOSE 5901 8080 3000 8765 4444
 
 WORKDIR /game/pd2
 

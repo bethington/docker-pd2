@@ -1,0 +1,460 @@
+[
+  {
+    "defense": 8,
+    "iLevel": 12,
+    "location": "Equip",
+    "quality": "Normal",
+    "type": "Chain Gloves"
+  },
+  {
+    "defense": 11,
+    "iLevel": 12,
+    "location": "Equip",
+    "quality": "Superior",
+    "stats": [
+      {
+        "name": "Increase Maximum Durability",
+        "stat_id": 75,
+        "value": 12
+      }
+    ],
+    "type": "Skull Cap"
+  },
+  {
+    "defense": 5,
+    "iLevel": 12,
+    "location": "Equip",
+    "quality": "Normal",
+    "type": "Belt"
+  },
+  {
+    "defense": 49,
+    "iLevel": 12,
+    "location": "Equip",
+    "quality": "Normal",
+    "sockets": 2,
+    "type": "Ring Mail"
+  },
+  {
+    "iLevel": 1,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 43,
+    "type": "Key"
+  },
+  {
+    "iLevel": 1,
+    "quality": "Inferior",
+    "quantity": 160,
+    "stats": [
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Throwing Knife"
+  },
+  {
+    "count": 15,
+    "iLevel": 12,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 3,
+    "type": "Key"
+  },
+  {
+    "defense": 2,
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Inferior",
+    "type": "Leather Gloves"
+  },
+  {
+    "defense": 1,
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Inferior",
+    "type": "Leather Gloves"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Inferior",
+    "quantity": 60,
+    "stats": [
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Throwing Knife"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Inferior",
+    "quantity": 108,
+    "stats": [
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Throwing Knife"
+  },
+  {
+    "defense": 2,
+    "iLevel": 4,
+    "location": "Stash",
+    "name": "Sash",
+    "quality": "Magic",
+    "type": "Sash",
+    "unidentified": true
+  },
+  {
+    "defense": 3,
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "sockets": 2,
+    "type": "Cap"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 146,
+    "type": "Bolts"
+  },
+  {
+    "iLevel": 1,
+    "isGem": true,
+    "location": "Stash",
+    "quality": "Normal",
+    "type": "Chipped Emerald"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Inferior",
+    "type": "Wand"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Inferior",
+    "stats": [
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Katar"
+  },
+  {
+    "iLevel": 4,
+    "location": "Stash",
+    "name": "Short Staff",
+    "quality": "Magic",
+    "type": "Short Staff",
+    "unidentified": true
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Inferior",
+    "stats": [
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Club"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "quantity": 255,
+    "type": "Arrows"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Superior",
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 1
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Hand Axe"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "stats": [
+      {
+        "name": "+2 to Smite",
+        "skill": "Smite",
+        "value": 2
+      },
+      {
+        "name": "+2 to Holy Bolt",
+        "skill": "Holy Bolt",
+        "value": 2
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Scepter"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "quality": "Normal",
+    "sockets": 1,
+    "stats": [
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Short Sword"
+  },
+  {
+    "iLevel": 2,
+    "location": "Stash",
+    "quality": "Inferior",
+    "type": "Wand"
+  },
+  {
+    "iLevel": 2,
+    "isEthereal": true,
+    "location": "Stash",
+    "quality": "Normal",
+    "stats": [
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Club"
+  },
+  {
+    "iLevel": 1,
+    "isGem": true,
+    "location": "Stash",
+    "quality": "Normal",
+    "type": "Chipped Topaz"
+  },
+  {
+    "iLevel": 1,
+    "location": "Stash",
+    "name": "Bronze Amulet of Dexterity",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 1
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 14
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "iLevel": 2,
+    "location": "Stash",
+    "name": "Small Charm",
+    "quality": "Magic",
+    "type": "Small Charm",
+    "unidentified": true
+  },
+  {
+    "iLevel": 2,
+    "location": "Stash",
+    "name": "Amulet of Greed",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Extra Gold from Monsters",
+        "stat_id": 79,
+        "value": 38
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "count": 7,
+    "iLevel": 12,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 2,
+    "type": "Key"
+  },
+  {
+    "iLevel": 12,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 9,
+    "type": "Key"
+  },
+  {
+    "iLevel": 12,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 7,
+    "type": "Key"
+  },
+  {
+    "iLevel": 12,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 8,
+    "type": "Key"
+  },
+  {
+    "count": 9,
+    "iLevel": 12,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 4,
+    "type": "Key"
+  },
+  {
+    "count": 14,
+    "iLevel": 12,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 5,
+    "type": "Key"
+  },
+  {
+    "iLevel": 2,
+    "location": "Inventory",
+    "name": "Amulet",
+    "quality": "Magic",
+    "type": "Amulet",
+    "unidentified": true
+  },
+  {
+    "iLevel": 1,
+    "location": "Inventory",
+    "quality": "Normal",
+    "type": "Chipped Skull"
+  },
+  {
+    "defense": 4,
+    "iLevel": 1,
+    "location": "Inventory",
+    "quality": "Normal",
+    "sockets": 1,
+    "type": "Buckler"
+  },
+  {
+    "iLevel": 1,
+    "isGem": true,
+    "location": "Inventory",
+    "quality": "Normal",
+    "type": "Chipped Emerald"
+  },
+  {
+    "iLevel": 1,
+    "isGem": true,
+    "location": "Inventory",
+    "quality": "Normal",
+    "type": "Chipped Topaz"
+  },
+  {
+    "iLevel": 1,
+    "location": "Inventory",
+    "quality": "Rare",
+    "type": "Short Sword",
+    "unidentified": true
+  },
+  {
+    "iLevel": 2,
+    "location": "Inventory",
+    "name": "Small Charm",
+    "quality": "Magic",
+    "type": "Small Charm",
+    "unidentified": true
+  },
+  {
+    "iLevel": 2,
+    "location": "Inventory",
+    "name": "Ring",
+    "quality": "Magic",
+    "type": "Ring",
+    "unidentified": true
+  },
+  {
+    "iLevel": 12,
+    "location": "Equip",
+    "name": "Consecrated Mace of Blight",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Minimum Poison Damage",
+        "stat_id": 57,
+        "value": 24
+      },
+      {
+        "name": "to Maximum Poison Damage",
+        "stat_id": 58,
+        "value": 24
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 59,
+        "value": 75
+      },
+      {
+        "name": "Damage to Undead",
+        "stat_id": 122,
+        "value": 71
+      },
+      {
+        "name": "to Attack Rating against Undead",
+        "stat_id": 124,
+        "value": 52
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Mace"
+  },
+  {
+    "defense": 3,
+    "iLevel": 1,
+    "location": "Equip",
+    "quality": "Inferior",
+    "type": "Buckler"
+  }
+]

@@ -1,0 +1,2440 @@
+[
+  {
+    "defense": 35,
+    "iLevel": 9,
+    "quality": "Normal",
+    "sockets": 1,
+    "type": "Studded Leather"
+  },
+  {
+    "defense": 4,
+    "iLevel": 4,
+    "name": "Wraith Fist",
+    "quality": "Rare",
+    "stats": [
+      {
+        "name": "to Strength",
+        "value": 1
+      },
+      {
+        "name": "Enhanced Defense",
+        "stat_id": 16,
+        "value": 18
+      },
+      {
+        "name": "Repairs %d durability per second",
+        "stat_id": 252,
+        "value": 3
+      }
+    ],
+    "type": "Leather Gloves"
+  },
+  {
+    "defense": 31,
+    "iLevel": 85,
+    "name": "Berserker's Headgear",
+    "quality": "Set",
+    "set": "Berserker's Arsenal",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 15
+      },
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 25
+      }
+    ],
+    "type": "Helm"
+  },
+  {
+    "defense": 6,
+    "iLevel": 19,
+    "name": "Loath Lock",
+    "quality": "Rare",
+    "stats": [
+      {
+        "name": "to Strength",
+        "value": 2
+      },
+      {
+        "name": "Enhanced Defense",
+        "stat_id": 16,
+        "value": 10
+      },
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 7
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 9
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 10
+      },
+      {
+        "chance": 10,
+        "level": 3,
+        "name": "10% Chance to cast level 3 Charged Bolt when struck"
+      }
+    ],
+    "type": "Belt"
+  },
+  {
+    "defense": 24,
+    "iLevel": 43,
+    "name": "Isenhart's Horns",
+    "quality": "Set",
+    "set": "Isenhart's Armory",
+    "stats": [
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 6
+      },
+      {
+        "name": "Physical Damage Taken Reduced by",
+        "range": {
+          "max": 4,
+          "min": 2
+        },
+        "stat_id": 34,
+        "value": 2
+      },
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 5
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 160,
+        "value": 5
+      }
+    ],
+    "type": "Full Helm"
+  },
+  {
+    "iLevel": 6,
+    "quality": "Normal",
+    "stats": [
+      {
+        "name": "+2 to Werebear",
+        "skill": "Werebear",
+        "value": 2
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Wirt's Leg"
+  },
+  {
+    "count": 2,
+    "iLevel": 6,
+    "quality": "Normal",
+    "stats": [
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Wirt's Leg"
+  },
+  {
+    "iLevel": 6,
+    "quality": "Normal",
+    "stats": [
+      {
+        "name": "+3 to Firestorm",
+        "skill": "Firestorm",
+        "value": 3
+      },
+      {
+        "name": "+1 to Werebear",
+        "skill": "Werebear",
+        "value": 1
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Wirt's Leg"
+  },
+  {
+    "count": 4,
+    "iLevel": 1,
+    "isGem": true,
+    "quality": "Normal",
+    "type": "Chipped Topaz"
+  },
+  {
+    "count": 2,
+    "iLevel": 1,
+    "isGem": true,
+    "quality": "Normal",
+    "type": "Chipped Ruby"
+  },
+  {
+    "count": 3,
+    "iLevel": 1,
+    "isGem": true,
+    "quality": "Normal",
+    "type": "Flawed Sapphire"
+  },
+  {
+    "iLevel": 1,
+    "isGem": true,
+    "quality": "Normal",
+    "type": "Chipped Sapphire"
+  },
+  {
+    "iLevel": 1,
+    "isGem": true,
+    "quality": "Normal",
+    "type": "Flawed Ruby"
+  },
+  {
+    "count": 4,
+    "iLevel": 1,
+    "quality": "Normal",
+    "type": "Chipped Skull"
+  },
+  {
+    "count": 3,
+    "iLevel": 1,
+    "isGem": true,
+    "quality": "Normal",
+    "type": "Flawed Emerald"
+  },
+  {
+    "iLevel": 1,
+    "isGem": true,
+    "quality": "Normal",
+    "type": "Flawed Topaz"
+  },
+  {
+    "count": 4,
+    "iLevel": 1,
+    "isGem": true,
+    "quality": "Normal",
+    "type": "Flawed Amethyst"
+  },
+  {
+    "iLevel": 1,
+    "isGem": true,
+    "quality": "Normal",
+    "type": "Flawed Diamond"
+  },
+  {
+    "defense": 11,
+    "iLevel": 28,
+    "name": "Iratha's Cuff",
+    "quality": "Set",
+    "set": "Iratha's Finery",
+    "stats": [
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 20
+      },
+      {
+        "name": "Half Freeze Duration",
+        "stat_id": 118,
+        "value": 1
+      },
+      {
+        "name": "Chance to Pierce",
+        "stat_id": 156,
+        "value": 20
+      }
+    ],
+    "type": "Light Gauntlets"
+  },
+  {
+    "defense": 33,
+    "iLevel": 28,
+    "name": "Arctic Binding",
+    "quality": "Set",
+    "set": "Arctic Gear",
+    "stats": [
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 40
+      },
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 30
+      }
+    ],
+    "type": "Light Belt"
+  },
+  {
+    "iLevel": 26,
+    "name": "Wraith Scratch",
+    "quality": "Rare",
+    "sockets": 1,
+    "stats": [
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 34
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 34
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 51
+      },
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 7
+      },
+      {
+        "name": "to Minimum Fire Damage",
+        "stat_id": 48,
+        "value": 1
+      },
+      {
+        "name": "to Maximum Fire Damage",
+        "stat_id": 49,
+        "value": 3
+      },
+      {
+        "name": "Mana stolen per hit",
+        "stat_id": 62,
+        "value": 5
+      },
+      {
+        "name": "+1 to Claws of Thunder",
+        "skill": "Claws of Thunder",
+        "value": 1
+      },
+      {
+        "name": "Deadly Strike",
+        "stat_id": 141,
+        "value": 20
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Dirk"
+  },
+  {
+    "defense": 33,
+    "iLevel": 60,
+    "name": "Spirit Wing",
+    "quality": "Rare",
+    "stats": [
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 43
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 43
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 88
+      },
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 13
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 13
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 24
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 13
+      },
+      {
+        "name": "Replenish Life",
+        "stat_id": 74,
+        "value": 5
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "stat_id": 99,
+        "value": 10
+      },
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Defensive Auras (Paladin)",
+        "value": 2
+      },
+      {
+        "name": "Repairs %d durability per second",
+        "stat_id": 252,
+        "value": 5
+      }
+    ],
+    "type": "Crown Shield"
+  },
+  {
+    "defense": 327,
+    "iLevel": 60,
+    "name": "Rattlecage",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Hit Causes Monster to Flee",
+        "stat_id": 112,
+        "value": 10
+      },
+      {
+        "name": "to Attack Rating",
+        "range": {
+          "max": 145,
+          "min": 100
+        },
+        "stat_id": 19,
+        "value": 141
+      },
+      {
+        "name": "Chance of Crushing Blow",
+        "stat_id": 136,
+        "value": 25
+      },
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 200
+      },
+      {
+        "name": "% Enhanced Damage",
+        "range": {
+          "max": 90,
+          "min": 60
+        },
+        "value": 79
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 79
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 79
+      }
+    ],
+    "type": "Gothic Plate"
+  },
+  {
+    "iLevel": 60,
+    "name": "Raven Loop",
+    "quality": "Rare",
+    "stats": [
+      {
+        "name": "to Strength",
+        "value": 7
+      },
+      {
+        "name": "to Energy",
+        "stat_id": 1,
+        "value": 7
+      },
+      {
+        "name": "to Mana",
+        "stat_id": 9,
+        "value": 13
+      },
+      {
+        "name": "to Minimum Damage",
+        "stat_id": 21,
+        "value": 7
+      },
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 17
+      },
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "stat_id": 80,
+        "value": 10
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 159,
+        "value": 7
+      }
+    ],
+    "type": "Ring"
+  },
+  {
+    "iLevel": 60,
+    "name": "Nokozan Relic",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "to Minimum Fire Damage",
+        "range": {
+          "max": 6,
+          "min": 3
+        },
+        "stat_id": 48,
+        "value": 6
+      },
+      {
+        "name": "to Maximum Fire Damage",
+        "range": {
+          "max": 12,
+          "min": 7
+        },
+        "stat_id": 49,
+        "value": 8
+      },
+      {
+        "name": "to Maximum Fire Resist",
+        "stat_id": 40,
+        "value": 10
+      },
+      {
+        "name": "Fire Resist",
+        "range": {
+          "max": 50,
+          "min": 25
+        },
+        "stat_id": 39,
+        "value": 44
+      },
+      {
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 3
+      },
+      {
+        "name": "Faster Hit Recovery",
+        "range": {
+          "max": 30,
+          "min": 20
+        },
+        "stat_id": 99,
+        "value": 23
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "iLevel": 1,
+    "isGem": true,
+    "quality": "Normal",
+    "type": "Chipped Diamond"
+  },
+  {
+    "count": 2,
+    "iLevel": 1,
+    "isGem": true,
+    "quality": "Normal",
+    "type": "Chipped Amethyst"
+  },
+  {
+    "iLevel": 1,
+    "quality": "Normal",
+    "type": "Skull"
+  },
+  {
+    "iLevel": 1,
+    "location": "Inventory",
+    "name": "Grand Charm of Dexterity",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 4
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 1,
+    "location": "Inventory",
+    "name": "Grand Charm of Life",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 7
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 11,
+    "location": "Inventory",
+    "name": "Grand Charm of Life",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 10
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 19,
+    "location": "Inventory",
+    "name": "Static Small Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Minimum Lightning Damage",
+        "stat_id": 50,
+        "value": 1
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "stat_id": 51,
+        "value": 9
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 8,
+    "location": "Inventory",
+    "name": "Grand Charm of Greed",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Extra Gold from Monsters",
+        "stat_id": 79,
+        "value": 27
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 7,
+    "location": "Inventory",
+    "name": "Lizard's Large Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Mana",
+        "stat_id": 9,
+        "value": 4
+      }
+    ],
+    "type": "Large Charm"
+  },
+  {
+    "defense": 26,
+    "iLevel": 75,
+    "location": "Equip",
+    "name": "Isenhart's Horns",
+    "quality": "Set",
+    "set": "Isenhart's Armory",
+    "stats": [
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 6
+      },
+      {
+        "name": "Physical Damage Taken Reduced by",
+        "range": {
+          "max": 4,
+          "min": 2
+        },
+        "stat_id": 34,
+        "value": 2
+      },
+      {
+        "corrupted": 1,
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 178
+      },
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 6
+      },
+      {
+        "corrupted": 1,
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 3
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 160,
+        "value": 6
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 59
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1901
+      }
+    ],
+    "type": "Full Helm"
+  },
+  {
+    "defense": 161,
+    "iLevel": 88,
+    "location": "Equip",
+    "name": "Sigon's Shelter",
+    "quality": "Set",
+    "set": "Sigon's Complete Steel",
+    "stats": [
+      {
+        "name": "Enhanced Defense",
+        "stat_id": 16,
+        "value": 25
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 30
+      },
+      {
+        "corrupted": 1,
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 30
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 39
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1709
+      }
+    ],
+    "type": "Gothic Plate"
+  },
+  {
+    "defense": 83,
+    "iLevel": 26,
+    "isEthereal": true,
+    "location": "Equip",
+    "name": "Sigon's Wrap",
+    "quality": "Set",
+    "set": "Sigon's Complete Steel",
+    "stats": [
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 20
+      },
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 20
+      }
+    ],
+    "type": "Plated Belt"
+  },
+  {
+    "defense": 15,
+    "iLevel": 82,
+    "location": "Equip",
+    "name": "Sigon's Sabot",
+    "quality": "Set",
+    "set": "Sigon's Complete Steel",
+    "stats": [
+      {
+        "name": "Faster Run\/Walk",
+        "stat_id": 96,
+        "value": 20
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 40
+      }
+    ],
+    "type": "Greaves"
+  },
+  {
+    "defense": 16,
+    "iLevel": 33,
+    "location": "Equip",
+    "name": "Corpse Touch",
+    "quality": "Rare",
+    "stats": [
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 1
+      },
+      {
+        "name": "Enhanced Defense",
+        "stat_id": 16,
+        "value": 36
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 40
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 8
+      },
+      {
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 1
+      },
+      {
+        "name": "Poison Length Reduced by",
+        "stat_id": 110,
+        "value": 25
+      }
+    ],
+    "type": "Light Gauntlets"
+  },
+  {
+    "iLevel": 17,
+    "location": "Inventory",
+    "name": "Fine Grand Charm of Dexterity",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 3
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 12
+      },
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 3
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 160,
+        "value": 3
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "defense": 10,
+    "iLevel": 17,
+    "location": "Inventory",
+    "name": "Stout Grand Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 10
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 26,
+    "location": "Inventory",
+    "name": "Large Charm of Flame",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Minimum Fire Damage",
+        "stat_id": 48,
+        "value": 2
+      },
+      {
+        "name": "to Maximum Fire Damage",
+        "stat_id": 49,
+        "value": 4
+      }
+    ],
+    "type": "Large Charm"
+  },
+  {
+    "iLevel": 1,
+    "location": "Inventory",
+    "name": "Bronze Large Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 4
+      }
+    ],
+    "type": "Large Charm"
+  },
+  {
+    "iLevel": 6,
+    "location": "Inventory",
+    "name": "Azure Large Charm of Greed",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 5
+      },
+      {
+        "name": "Extra Gold from Monsters",
+        "stat_id": 79,
+        "value": 10
+      }
+    ],
+    "type": "Large Charm"
+  },
+  {
+    "iLevel": 1,
+    "location": "Inventory",
+    "quality": "Normal",
+    "type": "Mephisto's Soulstone"
+  },
+  {
+    "iLevel": 88,
+    "location": "Equip",
+    "name": "The Eye of Etlich",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Defense vs. Missile",
+        "range": {
+          "max": 40,
+          "min": 10
+        },
+        "stat_id": 32,
+        "value": 33
+      },
+      {
+        "name": "to Light Radius",
+        "range": {
+          "max": 5,
+          "min": 1
+        },
+        "stat_id": 89,
+        "value": 5
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "Life stolen per hit",
+        "range": {
+          "max": 7,
+          "min": 3
+        },
+        "stat_id": 60,
+        "value": 7
+      },
+      {
+        "name": "to Minimum Cold Damage",
+        "range": {
+          "max": 6,
+          "min": 4
+        },
+        "stat_id": 54,
+        "value": 6
+      },
+      {
+        "name": "to Maximum Cold Damage",
+        "range": {
+          "max": 20,
+          "min": 12
+        },
+        "stat_id": 55,
+        "value": 12
+      },
+      {
+        "name": "an evil force",
+        "range": {
+          "max": 250,
+          "min": 50
+        },
+        "stat_id": 56,
+        "value": 113
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "iLevel": 88,
+    "location": "Equip",
+    "name": "Manald Heal",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Mana stolen per hit",
+        "range": {
+          "max": 7,
+          "min": 4
+        },
+        "stat_id": 62,
+        "value": 7
+      },
+      {
+        "name": "Replenish Life",
+        "range": {
+          "max": 8,
+          "min": 5
+        },
+        "stat_id": 74,
+        "value": 8
+      },
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 20
+      },
+      {
+        "name": "Regenerate Mana",
+        "stat_id": 27,
+        "value": 20
+      }
+    ],
+    "type": "Ring"
+  },
+  {
+    "iLevel": 79,
+    "location": "Equip",
+    "name": "Grim Finger",
+    "quality": "Crafted",
+    "stats": [
+      {
+        "name": "to Energy",
+        "stat_id": 1,
+        "value": 5
+      },
+      {
+        "name": "to Mana",
+        "stat_id": 9,
+        "value": 11
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 22
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 19
+      },
+      {
+        "name": "Life stolen per hit",
+        "stat_id": 60,
+        "value": 4
+      },
+      {
+        "name": "Replenish Life",
+        "stat_id": 74,
+        "value": 4
+      },
+      {
+        "name": "to Mana after each Kill",
+        "stat_id": 138,
+        "value": 2
+      }
+    ],
+    "type": "Ring"
+  },
+  {
+    "iLevel": 30,
+    "location": "Inventory",
+    "name": "Crimson Small Charm of Greed",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 3
+      },
+      {
+        "name": "Extra Gold from Monsters",
+        "stat_id": 79,
+        "value": 9
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 13,
+    "location": "Inventory",
+    "quality": "Normal",
+    "type": "Horadric Cube"
+  },
+  {
+    "iLevel": 19,
+    "location": "Inventory",
+    "name": "Azure Large Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 5
+      }
+    ],
+    "type": "Large Charm"
+  },
+  {
+    "iLevel": 24,
+    "location": "Inventory",
+    "name": "Small Charm of Shock",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Minimum Lightning Damage",
+        "stat_id": 50,
+        "value": 1
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "stat_id": 51,
+        "value": 4
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 17,
+    "location": "Inventory",
+    "name": "Small Charm of Fire",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Minimum Fire Damage",
+        "stat_id": 48,
+        "value": 2
+      },
+      {
+        "name": "to Maximum Fire Damage",
+        "stat_id": 49,
+        "value": 4
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 17,
+    "location": "Inventory",
+    "name": "Small Charm of Frost",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Minimum Cold Damage",
+        "stat_id": 54,
+        "value": 1
+      },
+      {
+        "name": "to Maximum Cold Damage",
+        "stat_id": 55,
+        "value": 2
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 56,
+        "value": 25
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 23,
+    "location": "Inventory",
+    "name": "Envenomed Small Charm of Dexterity",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 1
+      },
+      {
+        "name": "to Minimum Poison Damage",
+        "stat_id": 57,
+        "value": 68
+      },
+      {
+        "name": "to Maximum Poison Damage",
+        "stat_id": 58,
+        "value": 68
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 59,
+        "value": 50
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 30,
+    "location": "Inventory",
+    "name": "Grand Charm of Lightning",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Minimum Lightning Damage",
+        "stat_id": 50,
+        "value": 1
+      },
+      {
+        "name": "to Maximum Lightning Damage",
+        "stat_id": 51,
+        "value": 23
+      }
+    ],
+    "type": "Grand Charm"
+  },
+  {
+    "iLevel": 14,
+    "location": "Inventory",
+    "name": "Lizard's Large Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Mana",
+        "stat_id": 9,
+        "value": 4
+      }
+    ],
+    "type": "Large Charm"
+  },
+  {
+    "iLevel": 19,
+    "location": "Inventory",
+    "name": "Beryl Small Charm",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 4
+      }
+    ],
+    "type": "Small Charm"
+  },
+  {
+    "iLevel": 8,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 15,
+    "type": "Key"
+  },
+  {
+    "count": 2,
+    "iLevel": 1,
+    "isGem": true,
+    "location": "Inventory",
+    "quality": "Normal",
+    "type": "Diamond"
+  },
+  {
+    "iLevel": 30,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 2,
+    "type": "Flawless Sapphire"
+  },
+  {
+    "iLevel": 30,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 2,
+    "type": "Flawless Topaz"
+  },
+  {
+    "iLevel": 30,
+    "location": "Inventory",
+    "name": "Ruby Jewel",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 21
+      }
+    ],
+    "type": "Jewel"
+  },
+  {
+    "iLevel": 30,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 1,
+    "type": "Tir Rune"
+  },
+  {
+    "iLevel": 30,
+    "location": "Inventory",
+    "name": "Amulet of Fortune",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "Better Chance of Getting Magic Items",
+        "stat_id": 80,
+        "value": 18
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "iLevel": 30,
+    "location": "Inventory",
+    "name": "Trainer's Amulet",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "+%d to Javelin and Spear Skills",
+        "skill": "Summoning (Druid)",
+        "value": 1
+      }
+    ],
+    "type": "Amulet"
+  },
+  {
+    "iLevel": 38,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 1,
+    "type": "Flawless Skull"
+  },
+  {
+    "iLevel": 42,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 3,
+    "type": "Flawless Amethyst"
+  },
+  {
+    "iLevel": 31,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 1,
+    "type": "Amn Rune"
+  },
+  {
+    "iLevel": 34,
+    "location": "Inventory",
+    "name": "Bramble Whorl",
+    "quality": "Rare",
+    "stats": [
+      {
+        "name": "to Energy",
+        "stat_id": 1,
+        "value": 20
+      },
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 20
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "stat_id": 35,
+        "value": 2
+      },
+      {
+        "name": "to Minimum Cold Damage",
+        "stat_id": 54,
+        "value": 51
+      },
+      {
+        "name": "to Maximum Cold Damage",
+        "stat_id": 55,
+        "value": 142
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 56,
+        "value": 50
+      },
+      {
+        "name": "+2 to Meteor",
+        "skill": "Meteor",
+        "value": 2
+      }
+    ],
+    "type": "Sacred Globe"
+  },
+  {
+    "iLevel": 29,
+    "location": "Inventory",
+    "name": "Large Charm",
+    "quality": "Magic",
+    "type": "Large Charm",
+    "unidentified": true
+  },
+  {
+    "iLevel": 37,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 2,
+    "type": "Flawless Emerald"
+  },
+  {
+    "defense": 16,
+    "iLevel": 41,
+    "location": "Inventory",
+    "quality": "Rare",
+    "type": "Gauntlets",
+    "unidentified": true
+  },
+  {
+    "iLevel": 41,
+    "location": "Inventory",
+    "name": "Small Charm",
+    "quality": "Magic",
+    "type": "Small Charm",
+    "unidentified": true
+  },
+  {
+    "iLevel": 42,
+    "location": "Inventory",
+    "quality": "Normal",
+    "quantity": 1,
+    "type": "Flawless Diamond"
+  },
+  {
+    "defense": 70,
+    "iLevel": 12,
+    "isRuneword": true,
+    "location": "Equip",
+    "quality": "Normal",
+    "runeword": "Leaf",
+    "socketed": [
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Tir Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Ral Rune"
+      }
+    ],
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "an evil force",
+        "stat_id": 126,
+        "value": 3
+      },
+      {
+        "name": "to Fire Skills",
+        "stat_id": 363,
+        "value": 3
+      },
+      {
+        "name": "Defense",
+        "stat_id": 214,
+        "value": 16
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 33
+      },
+      {
+        "name": "+6 to Inferno",
+        "skill": "Inferno",
+        "value": 6
+      },
+      {
+        "name": "+3 to Fire Bolt",
+        "skill": "Fire Bolt",
+        "value": 3
+      },
+      {
+        "name": "+4 to Warmth",
+        "skill": "Warmth",
+        "value": 4
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+1 to Warmth",
+        "skill": "Warmth",
+        "value": 1
+      },
+      {
+        "name": "+3 to Inferno",
+        "skill": "Inferno",
+        "value": 3
+      },
+      {
+        "name": "+3 to Static Field",
+        "skill": "Static Field",
+        "value": 3
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Short Staff"
+  },
+  {
+    "defense": 122,
+    "iLevel": 80,
+    "location": "Stash",
+    "quality": "Normal",
+    "type": "Serpentskin Armor"
+  },
+  {
+    "iLevel": 12,
+    "location": "Stash",
+    "quality": "Superior",
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 1
+      },
+      {
+        "name": "Increase Maximum Durability",
+        "stat_id": 75,
+        "value": 10
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+3 to Charged Bolt",
+        "skill": "Charged Bolt",
+        "value": 3
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Short Staff"
+  },
+  {
+    "iLevel": 12,
+    "location": "Stash",
+    "quality": "Normal",
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+2 to Inferno",
+        "skill": "Inferno",
+        "value": 2
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Short Staff"
+  },
+  {
+    "iLevel": 12,
+    "location": "Stash",
+    "quality": "Normal",
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+3 to Warmth",
+        "skill": "Warmth",
+        "value": 3
+      },
+      {
+        "name": "+1 to Cold Enchant",
+        "skill": "Cold Enchant",
+        "value": 1
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Short Staff"
+  },
+  {
+    "iLevel": 12,
+    "location": "Stash",
+    "quality": "Normal",
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+3 to Warmth",
+        "skill": "Warmth",
+        "value": 3
+      },
+      {
+        "name": "+1 to Inferno",
+        "skill": "Inferno",
+        "value": 1
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Short Staff"
+  },
+  {
+    "iLevel": 85,
+    "location": "Stash",
+    "quality": "Superior",
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 8
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 8
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 1
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+3 to Ice Barrage",
+        "skill": "Ice Barrage",
+        "value": 3
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Battle Staff"
+  },
+  {
+    "iLevel": 28,
+    "location": "Stash",
+    "quality": "Inferior",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 13
+      },
+      {
+        "name": "+1 to Warmth",
+        "skill": "Warmth",
+        "value": 1
+      },
+      {
+        "name": "+1 to Inferno",
+        "skill": "Inferno",
+        "value": 1
+      }
+    ],
+    "type": "Jared's Stone"
+  },
+  {
+    "iLevel": 69,
+    "location": "Stash",
+    "quality": "Superior",
+    "stats": [
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 3
+      },
+      {
+        "name": "Increase Maximum Durability",
+        "stat_id": 75,
+        "value": 13
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 30
+      },
+      {
+        "name": "+2 to Blaze",
+        "skill": "Blaze",
+        "value": 2
+      },
+      {
+        "name": "+3 to Fire Wall",
+        "skill": "Fire Wall",
+        "value": 3
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Gothic Staff"
+  },
+  {
+    "iLevel": 88,
+    "location": "Stash",
+    "name": "Krintizs Skewer",
+    "quality": "Unique",
+    "stats": [
+      {
+        "name": "Ignore Target's Defense",
+        "stat_id": 115,
+        "value": 1
+      },
+      {
+        "name": "to Strength",
+        "value": 10
+      },
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 10
+      },
+      {
+        "name": "Mana stolen per hit",
+        "stat_id": 62,
+        "value": 7
+      },
+      {
+        "name": "% Enhanced Damage",
+        "range": {
+          "max": 70,
+          "min": 50
+        },
+        "value": 63
+      },
+      {
+        "name": "to Minimum Damage",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 21,
+        "value": 5
+      },
+      {
+        "name": "to Maximum Damage",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 22,
+        "value": 10
+      },
+      {
+        "name": "Enhanced Maximum Damage",
+        "stat_id": 17,
+        "value": 63
+      },
+      {
+        "name": "Enhanced Minimum Damage",
+        "stat_id": 18,
+        "value": 63
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Sabre"
+  },
+  {
+    "iLevel": 85,
+    "location": "Stash",
+    "name": "Angelic Halo",
+    "quality": "Set",
+    "set": "Angelic Raiment",
+    "stats": [
+      {
+        "name": "Replenish Life",
+        "stat_id": 74,
+        "value": 6
+      },
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 20
+      }
+    ],
+    "type": "Ring"
+  },
+  {
+    "iLevel": 24,
+    "location": "Stash",
+    "name": "Eagle Whorl",
+    "quality": "Rare",
+    "stats": [
+      {
+        "name": "to Mana",
+        "stat_id": 9,
+        "value": 20
+      },
+      {
+        "name": "Cold Resist",
+        "stat_id": 43,
+        "value": 30
+      },
+      {
+        "name": "Poison Resist",
+        "stat_id": 45,
+        "value": 16
+      },
+      {
+        "name": "Life after each Kill",
+        "stat_id": 86,
+        "value": 1
+      },
+      {
+        "name": "+2 to Warmth",
+        "skill": "Warmth",
+        "value": 2
+      },
+      {
+        "name": "+1 to Charged Bolt",
+        "skill": "Charged Bolt",
+        "value": 1
+      },
+      {
+        "name": "Half Freeze Duration",
+        "stat_id": 118,
+        "value": 1
+      },
+      {
+        "charges": "(13\/33 Charges)",
+        "level": 1,
+        "skill": "Teleport"
+      }
+    ],
+    "type": "Eagle Orb"
+  },
+  {
+    "defense": 70,
+    "iLevel": 82,
+    "location": "Stash",
+    "name": "Isenhart's Parry",
+    "quality": "Set",
+    "set": "Isenhart's Armory",
+    "sockets": 1,
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 40
+      },
+      {
+        "name": "Attacker Takes Damage of",
+        "stat_id": 238,
+        "value": 20
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 32
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1297
+      }
+    ],
+    "type": "Gothic Shield"
+  },
+  {
+    "iLevel": 43,
+    "location": "Stash",
+    "quality": "Normal",
+    "sockets": 3,
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+3 to Meteor",
+        "skill": "Meteor",
+        "value": 3
+      },
+      {
+        "name": "+1 to Ice Barrage",
+        "skill": "Ice Barrage",
+        "value": 1
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Battle Staff"
+  },
+  {
+    "defense": 50,
+    "iLevel": 84,
+    "isRuneword": true,
+    "location": "Stash",
+    "quality": "Normal",
+    "runeword": "Lore",
+    "socketed": [
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Ort Rune"
+      },
+      {
+        "iLevel": 1,
+        "isRune": true,
+        "quality": "Normal",
+        "type": "Sol Rune"
+      }
+    ],
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "to Energy",
+        "range": {
+          "max": 10,
+          "min": 5
+        },
+        "stat_id": 1,
+        "value": 7
+      },
+      {
+        "name": "to All Skills",
+        "stat_id": 127,
+        "value": 1
+      },
+      {
+        "name": "to Light Radius",
+        "stat_id": 89,
+        "value": 2
+      },
+      {
+        "name": "to Mana after each Kill",
+        "range": {
+          "max": 2,
+          "min": 1
+        },
+        "stat_id": 138,
+        "value": 2
+      }
+    ],
+    "type": "War Hat"
+  },
+  {
+    "iLevel": 6,
+    "location": "Stash",
+    "quality": "Normal",
+    "stats": [
+      {
+        "name": "+3 to Poison Creeper",
+        "skill": "Poison Creeper",
+        "value": 3
+      },
+      {
+        "name": "+1 to Firestorm",
+        "skill": "Firestorm",
+        "value": 1
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Wirt's Leg"
+  },
+  {
+    "count": 2,
+    "iLevel": 6,
+    "location": "Stash",
+    "quality": "Normal",
+    "stats": [
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Wirt's Leg"
+  },
+  {
+    "iLevel": 12,
+    "location": "Stash",
+    "name": "Mechanist's Short Staff of the Bat",
+    "quality": "Magic",
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Mana stolen per hit",
+        "stat_id": 62,
+        "value": 4
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+3 to Cold Enchant",
+        "skill": "Cold Enchant",
+        "value": 3
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Short Staff"
+  },
+  {
+    "iLevel": 12,
+    "location": "Stash",
+    "quality": "Normal",
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+2 to Cold Enchant",
+        "skill": "Cold Enchant",
+        "value": 2
+      },
+      {
+        "name": "+3 to Inferno",
+        "skill": "Inferno",
+        "value": 3
+      },
+      {
+        "name": "+2 to Static Field",
+        "skill": "Static Field",
+        "value": 2
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Short Staff"
+  },
+  {
+    "iLevel": 12,
+    "location": "Stash",
+    "name": "Mechanist's Short Staff of the Bear",
+    "quality": "Magic",
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Knockback",
+        "stat_id": 81,
+        "value": 1
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+2 to Fire Bolt",
+        "skill": "Fire Bolt",
+        "value": 2
+      },
+      {
+        "name": "+2 to Inferno",
+        "skill": "Inferno",
+        "value": 2
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Short Staff"
+  },
+  {
+    "iLevel": 12,
+    "location": "Stash",
+    "quality": "Normal",
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+3 to Ice Bolt",
+        "skill": "Ice Bolt",
+        "value": 3
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Short Staff"
+  },
+  {
+    "iLevel": 43,
+    "location": "Stash",
+    "quality": "Normal",
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 30
+      },
+      {
+        "name": "+1 to Fire Ball",
+        "skill": "Fire Ball",
+        "value": 1
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Jo Staff"
+  },
+  {
+    "iLevel": 11,
+    "location": "Stash",
+    "name": "Envenomed Short Staff",
+    "quality": "Magic",
+    "stats": [
+      {
+        "name": "to Minimum Poison Damage",
+        "stat_id": 57,
+        "value": 123
+      },
+      {
+        "name": "to Maximum Poison Damage",
+        "stat_id": 58,
+        "value": 123
+      },
+      {
+        "name": "an evil force",
+        "stat_id": 59,
+        "value": 50
+      },
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+2 to Fire Bolt",
+        "skill": "Fire Bolt",
+        "value": 2
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Short Staff"
+  },
+  {
+    "defense": 96,
+    "iLevel": 17,
+    "location": "Stash",
+    "name": "Isenhart's Case",
+    "quality": "Set",
+    "set": "Isenhart's Armory",
+    "stats": [
+      {
+        "name": "Defense",
+        "stat_id": 31,
+        "value": 40
+      },
+      {
+        "name": "Magic Damage Taken Reduced by",
+        "range": {
+          "max": 4,
+          "min": 2
+        },
+        "stat_id": 35,
+        "value": 2
+      },
+      {
+        "corrupted": 1,
+        "name": "Physical Damage Taken Reduced by",
+        "stat_id": 34,
+        "value": 7
+      },
+      {
+        "name": "ÿc1Corrupted",
+        "stat_id": 360,
+        "value": 46
+      },
+      {
+        "name": "Corrupt",
+        "stat_id": 361,
+        "value": 1843
+      }
+    ],
+    "type": "Breast Plate"
+  },
+  {
+    "defense": 4,
+    "iLevel": 1,
+    "location": "Stash",
+    "name": "Eagle Track",
+    "quality": "Rare",
+    "stats": [
+      {
+        "name": "to Dexterity",
+        "stat_id": 2,
+        "value": 1
+      },
+      {
+        "name": "Enhanced Defense",
+        "stat_id": 16,
+        "value": 16
+      },
+      {
+        "name": "Heal Stamina Plus",
+        "stat_id": 28,
+        "value": 10
+      },
+      {
+        "name": "Fire Resist",
+        "stat_id": 39,
+        "value": 5
+      }
+    ],
+    "type": "Boots"
+  },
+  {
+    "iLevel": 12,
+    "location": "Stash",
+    "quality": "Normal",
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+2 to Fire Bolt",
+        "skill": "Fire Bolt",
+        "value": 2
+      },
+      {
+        "name": "+2 to Cold Enchant",
+        "skill": "Cold Enchant",
+        "value": 2
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Long Staff"
+  },
+  {
+    "iLevel": 18,
+    "location": "Stash",
+    "name": "Havoc Knot",
+    "quality": "Rare",
+    "stats": [
+      {
+        "name": "to Energy",
+        "stat_id": 1,
+        "value": 2
+      },
+      {
+        "name": "to Mana",
+        "stat_id": 9,
+        "value": 17
+      },
+      {
+        "name": "to Attack Rating",
+        "stat_id": 19,
+        "value": 74
+      },
+      {
+        "name": "Lightning Resist",
+        "stat_id": 41,
+        "value": 14
+      },
+      {
+        "name": "Extra Gold from Monsters",
+        "stat_id": 79,
+        "value": 40
+      },
+      {
+        "name": "Half Freeze Duration",
+        "stat_id": 118,
+        "value": 1
+      }
+    ],
+    "type": "Ring"
+  },
+  {
+    "iLevel": 58,
+    "isEthereal": true,
+    "location": "Stash",
+    "quality": "Superior",
+    "stats": [
+      {
+        "name": "to Life",
+        "stat_id": 7,
+        "value": 30
+      },
+      {
+        "name": "to Maximum Damage",
+        "stat_id": 22,
+        "value": 1
+      },
+      {
+        "name": "Increase Maximum Durability",
+        "stat_id": 75,
+        "value": 14
+      },
+      {
+        "name": "+2 to Chain Lightning",
+        "skill": "Chain Lightning",
+        "value": 2
+      },
+      {
+        "name": "+2 to Energy Shield",
+        "skill": "Energy Shield",
+        "value": 2
+      },
+      {
+        "name": "+2 to Fire Mastery",
+        "skill": "Fire Mastery",
+        "value": 2
+      }
+    ],
+    "type": "Smoked Sphere"
+  },
+  {
+    "iLevel": 12,
+    "location": "Stash",
+    "quality": "Normal",
+    "sockets": 2,
+    "stats": [
+      {
+        "name": "Faster Cast Rate",
+        "stat_id": 105,
+        "value": 10
+      },
+      {
+        "name": "+2 to Fire Bolt",
+        "skill": "Fire Bolt",
+        "value": 2
+      },
+      {
+        "name": "+3 to Static Field",
+        "skill": "Static Field",
+        "value": 3
+      },
+      {
+        "name": "Melee Attacks Deal Splash Damage",
+        "stat_id": 359,
+        "value": 100
+      }
+    ],
+    "type": "Short Staff"
+  }
+]

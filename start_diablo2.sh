@@ -44,11 +44,20 @@ ln -sf /game/pd2 ./
 # Install DirectX for Project Diablo 2
 winetricks -q directx9
 
-# Start Project Diablo 2 in full screen windowed mode
+# Start Project Diablo 2 - with or without debugger based on DEBUG_MODE
 echo "Launching Project Diablo 2 in full screen windowed mode..."
 cd /game/pd2/ProjectD2
-wine Game.exe -ns -3dfx &
-GAME_PID=$!
+
+# Check if debugging is enabled
+if [ -n "$DEBUG_MODE" ] && [ "$DEBUG_MODE" != "none" ]; then
+    echo "🐛 DEBUG_MODE=$DEBUG_MODE detected - launching with debugger..."
+    /usr/local/bin/debug_diablo2.sh &
+    GAME_PID=$!
+else
+    echo "▶️  Normal mode - launching game directly..."
+    wine Game.exe -ns -3dfx &
+    GAME_PID=$!
+fi
 
 # Wait for window and position it for full screen windowed mode
 # sleep 5
